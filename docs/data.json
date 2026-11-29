@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29 09:25",
+ "updated_at": "2026-11-29 17:35",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -2541,6 +2541,12 @@
  ],
  "news": [
   {
+   "title": "SBI저축은행, 무주택자·취약계층 위한 年 8% 적금 출시 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oZ3EzaWJPci15YVJDMFE5M0NId2Zlc19rTUFFRWJYek15dndFUG5VQWpURVltQ1ZSVWVhUlcxZlpjOUxzb1hENWNMd29sc2lwVDZBMmlPdm5aUnpRQm1uNXRPdklfUjNJ?oc=5",
+   "source": "TradingView",
+   "date": "2026-11-28"
+  },
+  {
    "title": "농협상호금융, ‘농심천심예적금’ 출시 기념 이벤트 연장 - 팝콘뉴스",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzYTVpMi1maUxyYnFteTFaRUdDNjZSdndOUFlEMEFGbXFMN1VBLWJMUXBnVjhheEdEd0ZucGVpWDExdklsYkR4ODlaZ184Ni1kU3l2TnhjWmhWT3h0SXEyNE5zbXA5VlVEMGhEYU9R0gFyQVVfeXFMUDFsVDFIVjhhRTZzamg4VlFXNDJ6SjFTWjJEcEVUT2xpZFFWR2dfOFdsaVpENmJ6SFhBMUxOdzRZMnFLa29lWnN1cDJyS01WVDFia3pCblplUHN0emV5ZjY1WmlvMDR1Z0R6eUozVlZwVldR?oc=5",
    "source": "팝콘뉴스",
@@ -2605,16 +2611,9 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tQUxHaGRiNmgzaUpFZk9ZY0FlM1dPR2lUa1I1ZTVOVEtfcFFndFBfUTBfYVl3eFhMTER5WlE5LVB6Z3RzZW9aeHA4LU9VdS05R0k3TnlVVkRWVEJ1MnA4bXNJbFIzR0hCV282RA?oc=5",
    "source": "나남뉴스",
    "date": "2026-11-24"
-  },
-  {
-   "title": "\"결국 현금 모은 사람이 승자네요\" 시중은행, 연 15% 고금리 적금 '특판' 출시 | - www.nanamcom.co.kr",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpRVNWM3cxVXd2UVhGc1oxY1RNQlRBWFptT1dyRnByV2MwVjlWMnJ4dTlJbVFLbFpvcHFxYWR1U0J3dXFWTkFYaHpjb3RZV0h4eXZoQkcxQnQycEZuRlZJa3lJYVdwY3NlSmluUFBIenA?oc=5",
-   "source": "www.nanamcom.co.kr",
-   "date": "2026-11-24"
   }
  ],
  "news_seen": [
-  "974708cbf76b93dd",
   "bd1393fdd3366056",
   "43911cc77c6a1ac1",
   "ae23d111c67f61db",
@@ -3413,7 +3412,8 @@
   "752139893fc21bcd",
   "25e5f2e25ee9a69c",
   "0a0473068f104d2b",
-  "333f22ff5af8191a"
+  "333f22ff5af8191a",
+  "5bb0025b3278e4cd"
  ],
  "news_seeded": true,
  "news_products": [
