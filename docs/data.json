@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30 08:57",
+ "updated_at": "2026-11-30 16:54",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -1169,33 +1169,33 @@
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "정액적립식",
-     "intr_rate": 3.17,
-     "intr_rate2": 3.17
+     "intr_rate": 3.18,
+     "intr_rate2": 3.18
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "정액적립식",
-     "intr_rate": 3.75,
-     "intr_rate2": 3.75
+     "intr_rate": 3.8,
+     "intr_rate2": 3.8
     },
     {
      "save_trm": 24,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "정액적립식",
-     "intr_rate": 3.58,
-     "intr_rate2": 3.58
+     "intr_rate": 3.57,
+     "intr_rate2": 3.57
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "정액적립식",
-     "intr_rate": 3.65,
-     "intr_rate2": 3.65
+     "intr_rate": 3.61,
+     "intr_rate2": 3.61
     }
    ],
-   "best_rate": 3.75,
-   "best_base_rate": 3.75,
+   "best_rate": 3.8,
+   "best_base_rate": 3.8,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EC%9D%80%ED%96%89%20KDB%20%EA%B8%B0%EC%97%85%EC%A0%95%EA%B8%B0%EC%A0%81%EA%B8%88",
    "first_seen": "2026-07-10",
@@ -1218,47 +1218,47 @@
      "save_trm": 1,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.09,
-     "intr_rate2": 3.09
+     "intr_rate": 3.13,
+     "intr_rate2": 3.13
     },
     {
      "save_trm": 3,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.09,
-     "intr_rate2": 3.09
+     "intr_rate": 3.13,
+     "intr_rate2": 3.13
     },
     {
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.47,
-     "intr_rate2": 3.47
+     "intr_rate": 3.48,
+     "intr_rate2": 3.48
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.95,
-     "intr_rate2": 3.95
+     "intr_rate": 4.0,
+     "intr_rate2": 4.0
     },
     {
      "save_trm": 24,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.68,
-     "intr_rate2": 3.68
+     "intr_rate": 3.67,
+     "intr_rate2": 3.67
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.75,
-     "intr_rate2": 3.75
+     "intr_rate": 3.71,
+     "intr_rate2": 3.71
     }
    ],
-   "best_rate": 3.95,
-   "best_base_rate": 3.95,
+   "best_rate": 4.0,
+   "best_base_rate": 4.0,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EC%9D%80%ED%96%89%20KDB%20%EC%9E%90%EC%9C%A0%EC%A0%81%EA%B8%88",
    "first_seen": "2026-07-10",
@@ -1666,8 +1666,8 @@
      "save_trm": 12,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.43,
-     "intr_rate2": 4.23
+     "intr_rate": 3.44,
+     "intr_rate2": 4.24
     },
     {
      "save_trm": 24,
@@ -1684,8 +1684,8 @@
      "intr_rate2": 3.5
     }
    ],
-   "best_rate": 4.23,
-   "best_base_rate": 3.43,
+   "best_rate": 4.24,
+   "best_base_rate": 3.44,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EB%86%8D%ED%98%91%EC%9D%80%ED%96%89%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20NH%EC%A7%81%EC%9E%A5%EC%9D%B8%EC%9B%94%EB%B3%B5%EB%A6%AC%EC%A0%81%EA%B8%88",
    "first_seen": "2026-07-10",
@@ -2541,114 +2541,79 @@
  ],
  "news": [
   {
-   "title": "농협상호금융, '농심천심예적금' 출시 기념 이벤트... 오는 12월 4일까지...",
-   "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=160&item=&no=102481",
-   "source": "네이버뉴스",
+   "title": "수협은행, 출범 10주년 기념 특판 적금 출시…최고 연 10% 혜택 - 인더스트리뉴스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rSnhwcW1nY01pQndGa0Q3WmRDVmljOWxMSjVaOGRHMDJ4Ml9QRUlDT0RET2kydFJ2SHRGM293UnBaR0EzYnpwRTZLYkJYTmNBdGh1LVpfRWlBUFdxM0NWY3JZSGJzdzJESVZDMEpIOE01QQ?oc=5",
+   "source": "인더스트리뉴스",
    "date": "2026-11-30"
   },
   {
-   "title": "SBI저축은행, 무주택자·취약계층 위한 年 8% 적금 출시 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oZ3EzaWJPci15YVJDMFE5M0NId2Zlc19rTUFFRWJYek15dndFUG5VQWpURVltQ1ZSVWVhUlcxZlpjOUxzb1hENWNMd29sc2lwVDZBMmlPdm5aUnpRQm1uNXRPdklfUjNJ?oc=5",
-   "source": "TradingView",
-   "date": "2026-11-28"
+   "title": "Sh수협은행, 출범 10주년 맞아 적금 재출시…카드 연계 확대 - 미디어스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGU3M5Y1NtZklYVDh6aVhoTkVJZk0wWm9zVWpVbzRyMTJRSzVOQUpLZGl0ZDR5SmhaTFAwckhpS3VIU25zLVFYZGdPY3NPNGFNSTRmS2xMMGQ2aDlUcUsxM285TjB6VWZTb1Q5NtIBcEFVX3lxTE5TQjZUNkxXdFc0R1hSTDNnOWY1NG0tWGF3SV90cUJMb0hzVXJGUjNfZmtVY1BkY0VHYVhMbVJ0TkUyVFhsekxBd0VCcXh6SVJvMUJHcGtDRklycVRNUHAtc1RvdUlTOW9heW5YbXJmWno?oc=5",
+   "source": "미디어스",
+   "date": "2026-11-30"
   },
   {
-   "title": "농협상호금융, ‘농심천심예적금’ 출시 기념 이벤트 연장 - 팝콘뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzYTVpMi1maUxyYnFteTFaRUdDNjZSdndOUFlEMEFGbXFMN1VBLWJMUXBnVjhheEdEd0ZucGVpWDExdklsYkR4ODlaZ184Ni1kU3l2TnhjWmhWT3h0SXEyNE5zbXA5VlVEMGhEYU9R0gFyQVVfeXFMUDFsVDFIVjhhRTZzamg4VlFXNDJ6SjFTWjJEcEVUT2xpZFFWR2dfOFdsaVpENmJ6SFhBMUxOdzRZMnFLa29lWnN1cDJyS01WVDFia3pCblplUHN0emV5ZjY1WmlvMDR1Z0R6eUozVlZwVldR?oc=5",
-   "source": "팝콘뉴스",
-   "date": "2026-11-27"
+   "title": "수협은행, ‘Sh플러스알파적금’ 재출시 - CNB뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zUHJCZzhmYVNQZVRzbl9xcC1RVWlGT05sSVctZGtPT29uVU13T19TZUNmUzVnSkRJX003VHdxbVo1S2lSMVFMR3FhckJ0WWoxaDQtd3hwSG13MFlmMkxuNnVQX2pCX0QxeGtj?oc=5",
+   "source": "CNB뉴스",
+   "date": "2026-11-30"
   },
   {
-   "title": "농협상호금융, ‘농심천심예적금’ 출시 기념 이벤트 연장 - 팝콘뉴스",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PMXZsaVpXSTQtTkVlLU1oOVdvdlBWSzE2S2g3NENjQXUzOHgwU2lSdjJSYU9zT01senRKODdOa21hRkdlS2hKODYtZG54X2lBRXFfRzdvQVFxYi1MdjRRVVBwSV9Vcm9iS0ZKOGlqVdIBckFVX3lxTFAxbFQxSFY4YUU2c2poOFZRVzQyekoxU1oyRHBFVE9saWRRVkdnXzhXbGlaRDZiekhYQTFMTnc0WTJxS2tvZVpzdXAycktNVlQxYmt6Qm5aZVBzdHpleWY2NVppbzA0dWdEenlKM1ZWcFZXUQ?oc=5",
-   "source": "팝콘뉴스",
-   "date": "2026-11-27"
+   "title": "수협은행, 연 5%'Sh플러스알파적금' 재출시···2000좌 한정 판매 - 서울파이낸스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hYnpTaGdBbTVHdXN5aVowb2NiblVUVjZXazBtdkJrR1lJSkdsM1hvOXhhOTFBdVBzM3VIci1Pa3FpemRIbTg2OTNSbXZqSWhpem9GcElmclZYMU1sQmxWeUlFQ3ZwZmZtZWc?oc=5",
+   "source": "서울파이낸스",
+   "date": "2026-11-30"
   },
   {
-   "title": "농협상호금융, ′농심천심예적금′ 출시 기념 이벤트 12월 4일까지 연장 - 로컬세계",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1td0JLRGwxa2llTGJPemsyYWlfRkNnd3NnTDh4Y1huZ0hXWU5GaDBFbVJsLTNBSjd1VkcyMHUtWUxtVXhGUC05cU92Q1hxX3dOaXpMMndhZGJpaV9nYWdQZtIBWEFVX3lxTE1wZzlmR0hSSFVobWZfbG5KeThmRm83T1dJajJTTVZLSFUxZjhuQmdvZFNqeG9xcGxDS3VHRFgtdVRodGc2a0pLX19uNVNXNVR2dndFSlA4UVM?oc=5",
-   "source": "로컬세계",
-   "date": "2026-11-27"
+   "title": "Sh수협은행, 출범 10주년 특판 적금 출시…최고 연 10% 금리 효과 - 토요경제",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8ySEVHLXRfMWh2MzRZMWlZTko3YmJvREhZUWhiS0lyUlo1RnRYYzB6YUQtekZLYVVXMWlwYkU1RWxGa05UZUhTRkVPVXBTY0p0RWFBajVlUEpLWWxESXRKTUR2NFlaVkVLMVV2NGU3QdIBb0FVX3lxTE8ySEVHLXRfMWh2MzRZMWlZTko3YmJvREhZUWhiS0lyUlo1RnRYYzB6YUQtekZLYVVXMWlwYkU1RWxGa05UZUhTRkVPVXBTY0p0RWFBajVlUEpLWWxESXRKTUR2NFlaVkVLMVV2NGU3QQ?oc=5",
+   "source": "토요경제",
+   "date": "2026-11-30"
   },
   {
-   "title": "농협상호금융, ‘농심천심예적금’ 출시 이벤트 12월 4일까지 연장",
-   "link": "https://www.fntimes.com/html/view.php?ud=202611272250144695dd55077bc2_18",
-   "source": "네이버뉴스",
-   "date": "2026-11-27"
+   "title": "Sh수협은행, 최고 연 5% 적금 재출시 - 신아일보",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xWW5fWGZtN3MwTFpka0FFS3dCRmtYTGxUWktRMndwOHJ5R0gxWUZ6R0NwTVhuV0h4RXNZNXd2aHZ5Sl9fVUtON2hPME0xYkFNZUxEcUhHSS1RemV4ZVJmb0lELUN3aTF6Q2syNF8zZHc?oc=5",
+   "source": "신아일보",
+   "date": "2026-11-30"
   },
   {
-   "title": "농협상호금융, '농심천심예적금' 출시 기념 이벤트 연장",
-   "link": "http://www.popcornnews.net/news/articleView.html?idxno=141906",
-   "source": "네이버뉴스",
-   "date": "2026-11-27"
+   "title": "수협銀, 10주년 특판 적금 재출시…연 최대 10% 금리 - 뉴스포스트",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93M0xVV05QVmRPRWhmbHY1Wjd0RVBoQnVBaENpaDNKOGQteE9Ka3VVOGFjS2hBT3VXNTk1a3FBUy1jX3VfQVBDTzhwNzM5REdHcFFfc0Q0ZGllX0l3cFRHbkZpX3Q5Ri1n?oc=5",
+   "source": "뉴스포스트",
+   "date": "2026-11-30"
   },
   {
-   "title": "농협상호금융, ‘농심천심예적금’ 출시 이벤트 12월 4일까지 연장 - BBS불교방송",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBONHJzOE9FVXgyR0pIdUVJQ01LYllqRENpY1luVGl2NUpCWFpTX2RodGJlelZiUndnZUNEWjZidjRjZVhiWXpBanpwSi1nZVZqLVVnS0dUSTY4YUI5UjhkZGlBY01XM3ZYMDA4?oc=5",
-   "source": "BBS불교방송",
-   "date": "2026-11-27"
+   "title": "Sh수협은행, ‘Sh플러스알파적금’ 재출시 - 이지경제",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIek93ZjJGaFlfNFVUb2o4a2RDX0cxYXFtMWJTbS1RamxsNVNjS1ctZi1pU1ZSNWtjYThodXl5YU5ReU9faHZxekhwRUs5YWE5U0RKUGk0bktfSUZhajVSSmNLMkpYeXBjVFgyQWVB?oc=5",
+   "source": "이지경제",
+   "date": "2026-11-30"
   },
   {
-   "title": "농협상호금융, 예적금 출시 이벤트 12월 4일까지 연장 - 오늘경제",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9haDhXYWVJcTZyRWk0azJRdnhzaktMSnJCRHNxUWZqVWNreHo5QXBGN3BVLVEtcUU4SE9GNTI0OEI1RDRlT29WZkM0Z0pkTGdmUUQ4OVk5Wk8wYnNOMkhQU05EMzJKX3I5Yl9fVndNUVJRZ1E?oc=5",
-   "source": "오늘경제",
-   "date": "2026-11-27"
+   "title": "Sh수협은행, 10주년 맞아 ‘Sh플러스알파적금’ 재출시…최고 연 5.0% - 뉴스퀘스트",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpLWhQdXVsQVdxMVpNcnlFRG82aXZxSy0xT1NiTWVUSFFBUHFZYWNBNUdGN1NZTXR5M3liVHZteGFJT0tCUFZaVTlqR3hpTG90RUN2c2ZlcmYyR3VtWWQ3aFRUek5IMTlZU08yaHBkbw?oc=5",
+   "source": "뉴스퀘스트",
+   "date": "2026-11-30"
   },
   {
-   "title": "농협상호금융, '농심천심예적금' 출시 이벤트 12월 4일까지 연장",
-   "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121420",
-   "source": "네이버뉴스",
-   "date": "2026-11-27"
+   "title": "Sh수협은행, 7차례 완판 'Sh플러스알파적금' 재출시 - 파이낸셜포스트",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNLVVZYU9Ea0xNUHFLUkRTaV9oUWFPdWpnanREcktVVjlwSHl5dmJMUlZfdDRiMGlZYUdKMUsyX1JZSU5Xck54U2xabGZYLVhnQWlyMmliR0c3X2ZMTUJ3X0c3SV93QWZQLVJqRldJM2RibFZy?oc=5",
+   "source": "파이낸셜포스트",
+   "date": "2026-11-30"
   },
   {
-   "title": "농협상호금융, 예적금 출시 이벤트 12월 4일까지 연장",
-   "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1108083",
-   "source": "네이버뉴스",
-   "date": "2026-11-27"
+   "title": "Sh수협은행, '플러스알파적금' 재출시…최고 연 5.0% 금리 준다 - 포인트데일리",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2b3FyRkJzcUpUX1V2S29DTWdlRWNrRGpEZThVQ0NkczNjcmY0bkhaMlVoSjlGQ3dZQ05pbFZnUlE1d0RicnhrLVdNZF82YVh1cTZHSjJRWFBydFFiZ05jSFNZcDZhSEQzREt2SmNaUWPSAXRBVV95cUxPZV9BUmtqVnBGUFI2R3dfME14eFZMdFZ5LXRPemZ5Y2tJWVVxME1ndFQ0R1JLeUZmS09SWXJKTFQzcG1SelRGTHFobzJoTHI3OTVWdUZEbE5ldmJxRmJRNXM2YjNEQ0J1REVfS1AzN2lWcHh4Vg?oc=5",
+   "source": "포인트데일리",
+   "date": "2026-11-30"
   },
   {
-   "title": "농협상호금융, '농심천심예적금' 출시 기념 이벤트 내달 4일까지 연장",
-   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92776",
-   "source": "네이버뉴스",
-   "date": "2026-11-27"
+   "title": "Sh수협은행, 연 5% 적금 재출시…카드 연계 시 최대 10% - 중앙이코노미뉴스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SZUNrem8zZUZ5YjYwdlZNd2RxRlYyVTRpbFNGd0xyZW1hcGJnenFPdWpsX3NXWTdTdFptT1pENGxWR05LR2Z4MEdIR2lheG9rZGsyTGdNeThPaG9uLW1KMHNiRU55aW9Qck1PVjJ6N1ZZQQ?oc=5",
+   "source": "중앙이코노미뉴스",
+   "date": "2026-11-30"
   }
  ],
  "news_seen": [
-  "43911cc77c6a1ac1",
-  "ae23d111c67f61db",
-  "273bc3ed18477676",
-  "46814c0cf8080eeb",
-  "4c655558f578a11f",
-  "7c1ceb2a6af54b84",
-  "0f0890d12c40387c",
-  "e2826e4e418fbbb8",
-  "e5455f9dc3ce77a0",
-  "7dd350c17d4be3df",
-  "3c7b60c16ce26bc8",
-  "4001b52622ce9eb0",
-  "cd4216c8c1b561da",
-  "cc602355006e0b29",
-  "e74df302e38e9eb5",
-  "0cf4364dbe8220a2",
-  "c690d58e3a54a8e9",
-  "a465afa7ecf29ae8",
-  "7ec2e538d104319a",
-  "dbf19e7c42dad130",
-  "8dbd6f81cd64fbb6",
-  "b6d58729b7bd13e3",
-  "fd38547e87c79237",
-  "9823cd77b2f81f5a",
-  "b438cdddaa3dcebf",
-  "450a1b405cae5834",
-  "ccdf67aa93dda03d",
-  "c0150da98499bb7f",
-  "43efc9e3f3713a19",
-  "eedcf04487d7b0b0",
-  "16b92c198241be55",
-  "df5383c5312adf9d",
-  "9afd78329ca7c6aa",
-  "1c49727f250c274c",
-  "2670dfdd0a684684",
   "058b8d2da80e124b",
   "5c629db620bd44ef",
   "444787216c6039da",
@@ -3413,10 +3378,80 @@
   "0a0473068f104d2b",
   "333f22ff5af8191a",
   "5bb0025b3278e4cd",
-  "91c4353fbb10f203"
+  "91c4353fbb10f203",
+  "ea95bb5d442117a1",
+  "fc340ea6b69cd035",
+  "0aced736daec58c9",
+  "ab9d6cdc570bfcd3",
+  "3a1137520831782f",
+  "6a0e5de065a0979a",
+  "73a526228a094095",
+  "8b0680b6a94d179b",
+  "c74d869537c2521d",
+  "62442b04fa9bdcdd",
+  "2d4cbc1bb0f7b420",
+  "6b93d4630fc52622",
+  "ea54eaf30033c0a6",
+  "e598c9ec8fa6356a",
+  "b274a9775ca4ca92",
+  "8abce85243891f16",
+  "fc384869ce36f007",
+  "c50dd6d6835f1473",
+  "4da19cfcbe0a8f7b",
+  "32692c497f2682f9",
+  "40d014afd0dba812",
+  "17d6110d1f8034b1",
+  "b719845d05f4f2e9",
+  "02ae486b313e1161",
+  "5f2f868da9dce41a",
+  "af52dc7a7225b7cb",
+  "9282c2aaecb00fcd",
+  "194c8af28dbeec3c",
+  "7b84cff30ec897f3",
+  "1b48794bd31bae2c",
+  "3d8fb4ebdeba72a1",
+  "7bf7694dd046936d",
+  "b24e423201acd60d",
+  "25e4ca2eb10170b4",
+  "e2fe18f0abd9c8bc"
  ],
  "news_seeded": true,
  "news_products": [
+  {
+   "bank": "수협은행",
+   "name": "Sh플러스알파적금",
+   "norm": "Sh플러스알파적금",
+   "rate": 5.0,
+   "first_news": "2026-11-30",
+   "count": 24,
+   "articles": [
+    {
+     "title": "수협은행, ‘Sh플러스알파적금’ 재출시 - CNB뉴스",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zUHJCZzhmYVNQZVRzbl9xcC1RVWlGT05sSVctZGtPT29uVU13T19TZUNmUzVnSkRJX003VHdxbVo1S2lSMVFMR3FhckJ0WWoxaDQtd3hwSG13MFlmMkxuNnVQX2pCX0QxeGtj?oc=5",
+     "source": "CNB뉴스",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "수협은행, 연 5%'Sh플러스알파적금' 재출시···2000좌 한정 판매 - 서울파이낸스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hYnpTaGdBbTVHdXN5aVowb2NiblVUVjZXazBtdkJrR1lJSkdsM1hvOXhhOTFBdVBzM3VIci1Pa3FpemRIbTg2OTNSbXZqSWhpem9GcElmclZYMU1sQmxWeUlFQ3ZwZmZtZWc?oc=5",
+     "source": "서울파이낸스",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Sh수협은행, 최고 연 5% 적금 재출시 - 신아일보",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xWW5fWGZtN3MwTFpka0FFS3dCRmtYTGxUWktRMndwOHJ5R0gxWUZ6R0NwTVhuV0h4RXNZNXd2aHZ5Sl9fVUtON2hPME0xYkFNZUxEcUhHSS1RemV4ZVJmb0lELUN3aTF6Q2syNF8zZHc?oc=5",
+     "source": "신아일보",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Sh수협은행, ‘Sh플러스알파적금’ 재출시 - 이지경제",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIek93ZjJGaFlfNFVUb2o4a2RDX0cxYXFtMWJTbS1RamxsNVNjS1ctZi1pU1ZSNWtjYThodXl5YU5ReU9faHZxekhwRUs5YWE5U0RKUGk0bktfSUZhajVSSmNLMkpYeXBjVFgyQWVB?oc=5",
+     "source": "이지경제",
+     "date": "2026-11-30"
+    }
+   ],
+   "in_disclosure": false
+  },
   {
    "bank": "하나은행",
    "name": "EDM 나눔 적금",
@@ -3922,41 +3957,6 @@
      "link": "https://www.hdhy.co.kr/news/articleView.html?idxno=35365",
      "source": "네이버뉴스",
      "date": "2026-10-07"
-    }
-   ],
-   "in_disclosure": false
-  },
-  {
-   "bank": "우리은행",
-   "name": "최고 연 9.0% 대박 적금 잡는다",
-   "norm": "최고연9.0%대박적금잡는다",
-   "rate": 9.0,
-   "first_news": "2026-10-04",
-   "count": 18,
-   "articles": [
-    {
-     "title": "“최고 연 9.0% 대박 적금 잡는다”… 우리은행, ‘우리금융 다함께 적금2’ 전격 출시 - 스마트경제",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xdVRVM3FySEZ3Qk1sZ3I3Wm5Rb1ZZb3luaGRFaHZ4QzlQbjBJaHRHWjhYVW52SnRIWkwxN3NjYWJXMVdvcUpoQ3JIX1o5TDlGVnRnYXYtSEVydTJoNjk2T3dWOW13dEN6WUpWTDVOMnA?oc=5",
-     "source": "스마트경제",
-     "date": "2026-10-05"
-    },
-    {
-     "title": "우리은행,‘우리금융 다함께 페스타’연계 최고 연 9.0% 적금 출시 - 글로벌뉴스통신GNA",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yb2d0VGM4MVltNmdaY2JiZTlHUEFVSWFkOHJHVmRBdGhEbXNXU0hURmZ3Vk1ocDdQLWFxMFV2R0V3S3FaWlJzSjI2b0pUUmNVbkZTU0lwaFlfZGdtcXhlMXBXMjBVd0Q4Qm03T19ZT3NHYWVx?oc=5",
-     "source": "글로벌뉴스통신GNA",
-     "date": "2026-10-05"
-    },
-    {
-     "title": "우리은행, 연 9.0% 적금 출시했지만∙∙∙계열사 실적 몰아주기 꼼수 - 한국신용신문",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OLUFJbDkxLS1hMURROGNpS3lRd1ZyT0JIejNtRjJlYWNOZXdRUk92UElfWVJCSTBxai0wRWxmMXJPSWdrWlBvRWVqUGlhS1R2OHJoZXV5LUdBV1VIbzJmSE9EQ01FcjhFTkdF?oc=5",
-     "source": "한국신용신문",
-     "date": "2026-10-05"
-    },
-    {
-     "title": "우리은행, '우다페' 연계 적금 출시…최고 연 9.0% - 화이트페이퍼",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WYWJyM0M0ZURvTnFGaVhnNTM3WGVFVl9uR1J1SE1TUmRBMkg5eXVwdVhEUHF6cTZvdUxrVm14eHdnZnM4dXlUZ0Fmd3RDMVJPOEZOX2hCNE9lVm1fenVBYjZkNWNIWWROblhrampPRznSAXNBVV95cUxQaGR5QVA2anpNTmpVMDBjbWJ3VTZXTm0xTVJBdktzaDVKZThjMkpra2V4QnRvX0haWC03QmhoUmxqWThNZ3pVQnFVeVJ0bm5JUFQ5d3hjOXhienMxMW9KbW9XYllBUEt1WDFmOUtFSmdDRXZV?oc=5",
-     "source": "화이트페이퍼",
-     "date": "2026-10-05"
     }
    ],
    "in_disclosure": false
