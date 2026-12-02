@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01 19:39",
+ "updated_at": "2026-12-02 17:44",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -29,7 +29,7 @@
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "자유적립식",
      "intr_rate": 2.7,
-     "intr_rate2": 3.85
+     "intr_rate2": 4.1
     },
     {
      "save_trm": 24,
@@ -43,7 +43,7 @@
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "자유적립식",
      "intr_rate": 2.5,
-     "intr_rate2": 3.8
+     "intr_rate2": 3.9
     },
     {
      "save_trm": 36,
@@ -57,7 +57,7 @@
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "자유적립식",
      "intr_rate": 2.5,
-     "intr_rate2": 3.8
+     "intr_rate2": 3.9
     }
    ],
    "best_rate": 4.1,
@@ -85,17 +85,17 @@
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "정액적립식",
      "intr_rate": 3.45,
-     "intr_rate2": 3.45
+     "intr_rate2": 3.65
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "자유적립식",
      "intr_rate": 3.45,
-     "intr_rate2": 3.45
+     "intr_rate2": 3.65
     }
    ],
-   "best_rate": 3.45,
+   "best_rate": 3.65,
    "best_base_rate": 3.45,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%9A%B0%EB%A6%AC%EC%9D%80%ED%96%89%20WON%EC%A0%81%EA%B8%88",
@@ -1666,8 +1666,8 @@
      "save_trm": 12,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.45,
-     "intr_rate2": 4.25
+     "intr_rate": 3.46,
+     "intr_rate2": 4.26
     },
     {
      "save_trm": 24,
@@ -1684,8 +1684,8 @@
      "intr_rate2": 3.5
     }
    ],
-   "best_rate": 4.25,
-   "best_base_rate": 3.45,
+   "best_rate": 4.26,
+   "best_base_rate": 3.46,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EB%86%8D%ED%98%91%EC%9D%80%ED%96%89%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20NH%EC%A7%81%EC%9E%A5%EC%9D%B8%EC%9B%94%EB%B3%B5%EB%A6%AC%EC%A0%81%EA%B8%88",
    "first_seen": "2026-07-10",
@@ -2541,99 +2541,79 @@
  ],
  "news": [
   {
-   "title": "우대조건 하나만 맞아도 8% 이자…우리銀, ‘골라담는 적금’ 출시 - 재외동포신문",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lcFdYNmRjbE9RUDdSOGdiYV9RVWRBRTItZ3BMcjRrcGJFNFUxSTBNeWFCQjlSSjhFdlZYNm9BQUFaX0ZOY2M5bkVVaGNNOEtpRTc4Y3hXXzNwMHl6emo0RjRNempZVVhWNVZVYw?oc=5",
-   "source": "재외동포신문",
-   "date": "2026-12-01"
+   "title": "우리은행, ‘우대조건 골라 담는 적금’ 출시…최고 연 8% - BI KOREA",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KWDFQeFk4ZE4tNnp3TUlJT1hlazREQlVwTjVJVGM0ZVZFdjVxS0s3TTM4NlhlVkRfY3pvYjRqLUpIRjNxR3d2Uk5oZW05Mk9obVBXOVhId1FCeWxtMmxZaFVWaHpJSlE?oc=5",
+   "source": "BI KOREA",
+   "date": "2026-12-02"
   },
   {
-   "title": "우리은행, 고객 맞춤형 금리 혜택 '우리 FIT 적금' 출시 - 진일보 | 전남일보",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fWmJaa3pGTlJ0QXJXUERUMXRPNGtvbHY5b1NtZHdBeWJIdmRBOWNPVENOaDJKNl9oLW9QaEc1U2tyZDdiSmJKd04teE81aFBjTlUyME9QMlVVVmR5dFBhVUZiNmI2SEV0ODdXZGFTRQ?oc=5",
-   "source": "진일보 | 전남일보",
-   "date": "2026-12-01"
+   "title": "우리銀, 우대조건 골라 담는 적금 출시...최고 연 8% - THE NEWS",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xb2xNSUtaQzJhRmJibFVjQjU0ZFZnZmRlaTZ0RVN1d3JEdzNmeTRROXdSOUcwdVZxV1lGWFE2eHNueFNGN05HRzZ0UEEyNExyNVRCTEYzRHV0Q2gtNXB1S2k1R0Y5blVqWDlvVFVKVdIBb0FVX3lxTE4xb2xNSUtaQzJhRmJibFVjQjU0ZFZnZmRlaTZ0RVN1d3JEdzNmeTRROXdSOUcwdVZxV1lGWFE2eHNueFNGN05HRzZ0UEEyNExyNVRCTEYzRHV0Q2gtNXB1S2k1R0Y5blVqWDlvVFVKVQ?oc=5",
+   "source": "THE NEWS",
+   "date": "2026-12-02"
   },
   {
-   "title": "우리은행, 고객 맞춤형 우대금리 제공 ‘우리 FIT 적금’ 출시 - BBS불교방송",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ibV93MDdmZ3dNeVpoQ0xFeElkWkV3M1hsM2YtaXVGTEtDZjBkQXRkRW5zQ0tpNkFveEctSlloRC1YM2NNSGY2SEs1a2VxVFVER2p4ejhIeVlLTEg2M1pfNERXSkJyR0N1NVE4?oc=5",
-   "source": "BBS불교방송",
+   "title": "'농심천심예적금' 출시 기념 이벤트 12월 4일까지 연장",
+   "link": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66513",
+   "source": "네이버뉴스",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "우리은행, 우대조건도 ‘내 맘대로’…최고 연 8% 적금 출시 - 스트레이트뉴스",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDWll4S0FLb0xfMG5TNG45ZXFKSzIyMFVxalFiNFl1elF5cDU2TmF3UHJhVEhJT1BZT3M2aGdNY2xOd2psRkJCa1RZRUk3dzBVX3B6TVZsdXBrdEFPSEF3T2pIZWs4RThoM3VvZ0hvemw5WXPSAXdBVV95cUxORnhWWUxET3pDNFRDZjAxcjcyUFJJTnJNcEhYMFVqeVpEM0hRc0VXVjFMN3pEYUhFeENFU2I4NGFod3NLRzVrOTlYSmpTRmx3dnpsay1KNXI0ZXB6d0hLN0I3ZlhTX0UwWDdUS3lBa0FmNDB5VkRjZw?oc=5",
+   "source": "스트레이트뉴스",
    "date": "2026-12-01"
   },
   {
    "title": "우리은행, 우대조건 골라 받는 적금 출시…최고 연 8% - 조세일보",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OY3haRlBPWlpobEZFMU5lZW1SaW9XUkdZYXltOUZkaXZVZlV5eUw0MU5rNGg0MUw4bDRnSGxnZ3NlUkhFNnJ3T2V2c3FZM0d2Q1FOQ3lDMW84dWVSczQwOXN5MzNxWWxoT0E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIYlFRZWZtQzVMb2RWZzdDaFVVZFJXc180a0JxXzNfM0V6eVNqT2hsSE5pcTBGbnJYTDUxU3kwUzdwSjdRTHdpcXE1ek5GNDgxbUpQbnlLd2JKbFdscnpjMm43SVlfYnBNb0FUb2x6SQ?oc=5",
    "source": "조세일보",
    "date": "2026-12-01"
   },
   {
-   "title": "우리은행, 최고 연 8% '우리 FIT 적금' 출시 - 서울경제TV",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wS1VfV3hBVjV1SUZiUGNyaXVOOXVPMkxZb0dlWUJWY1hsUjE4VnBCaGx4dHgteDNockpTUURiV2IycFlzSmVvQW9yd2h0UUR5aTZyWjFPZm02aGFyeFJCZ1NSbE8?oc=5",
-   "source": "서울경제TV",
+   "title": "우리은행, 예금금리 상향…최고 8% 적금 출시 - 팩트인뉴스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IRW95cm5VWnl5V1RoOUxveFNIc2Y3TjNRdEN6S1gwOV9IVFktN3BZVlBJMDJMejI5WUJmMV9HN2JFY19rYUhveHkweVZORUYxVWRhTTViMXVOaU9Ydm1vWF9PVUxiZ2JXU3hjak9wRm_SAXRBVV95cUxQbXVvYk8yZ0lRTFRKaDJsWnZqQU95UjFfaXJXT2N0dDk0SG1BWHNUZ25pNkVtZGZKUXd2NFBLelZMdnRtSlJJZF9QaENYak5Vdmhmb3Vpd0tUYXBobDNYRW5pczdoWkZGbVRkbVZWcWhNb0NXZQ?oc=5",
+   "source": "팩트인뉴스",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "우리은행, 우대조건 직접 선택하는 '우리 FIT 적금' 출시…최고 연 8% - 알파경제",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wUEVCRUZxM2Y5UDYxbDhHMFdMRnZ2NmR4cDhOelJ2UVB0UEF3ZHVnbGtIU1htamZvREU5NFBUVnEyWVZCWVkycktESVh0MHBWWHBWa2ZVdy1PbHZPTkpoTVJpemdJQmFpZG9hdGNR?oc=5",
+   "source": "알파경제",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "우리은행, 우대조건 직접 고르는 적금 출시…최고 연 8% - 한스경제",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuTlE1Sk53dUZHMUh4ZEhPaWZ0d251RkczOVVkNWM5QklSZXRicGJ0WmUzQjlLTHlfZnI0dWlpeGFsT1JrcTZwLXhIOVhhaUZXMTFDa2Fzb25IMmlseVdOa2E3bFNhdXpXNFZF0gFvQVVfeXFMTVJCWWNDQmZ5UnFkNENYV1dRT0ltenJPdjdDMzFHQzg0OUNuVUFleVRwOVktR2VBUHRHbDZES3AyU2hhdlJCVU9UZnJId0l2QWx5ek04MnpYbDNUMy1xSzlMWGdWTWNLRWY4ODJvajQ0?oc=5",
+   "source": "한스경제",
    "date": "2026-12-01"
   },
   {
    "title": "우리은행, 최고 연 8% ‘우리 FIT 적금’ 출시 - 디지털데일리",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxM3BzYkdZV0Z4YmFLZHpNQ1doT3ZQaHVqc1pmV3BSTTR1TFZJckt0RHZSTU8zMlNEMkhPaDZxSXUxSzBiaTJPbW5nTGNDVmE4alBPYU5ZdWM5QTJkRS1fLWR0RXA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tVGRCRVRKUzY3Zm9hS3V4bXFMZVVTN2xKd0RUZzc5WjREOXVRUGlQU1pZcmZnSi1MR0ZZWTZINWhua0ZoZGVBTkoxLXVUQ2loWUFGXzZiN2FoMmtra1NINTVZXzF0TXM?oc=5",
    "source": "디지털데일리",
    "date": "2026-12-01"
   },
   {
-   "title": "우리은행, 우대조건 골라 담는 적금 출시…최고 연 8% - 중소기업신문",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3QzFrZTFaU3B4cFM4aDg5bjJSUmNpX3g0SEEzVF9FaWV3dXRkRkR3bHM0RGNKaVBLUndNaGlkdV9CdUNjNklJRmpQcDMwYTRNVHAtYUE4TzVnSEFNMUR1QUZqUV9HcHRQWV8yQnhR?oc=5",
-   "source": "중소기업신문",
+   "title": "케이뱅크, 외국인 금융서비스 출시…예·적금부터 사업자통장까지 - 팍스경제TV",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtY3RGYml3MWFWU1dUY3ZMOUh3OG4tTlZ1MHJmeTk4c25ocXhYSkFwVF93NTg2eGNXbEI3YVZnUU5EaHBxQnplN2lfMGp3Z0FhTEtLYnFZYjdlaGVsdXhiT1VsVmFjUUFq?oc=5",
+   "source": "팍스경제TV",
    "date": "2026-12-01"
   },
   {
-   "title": "우리은행, 고객 맞춤형 ‘우리 FIT 적금’ 출시… 최고 연 8.0% 금리 제공 - S저널",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlMDdlMTFZN21ackt5c1lTZVI3TzdVRU5fdUVwSmNieW4tU1RUa2Q4VkUzcDVSSTZBS0FaWllIZE9JcV91NWVVM254R25zV1M0bTM0TVg3WDRJc2RIYlJsWVBMUWVsS0tydi0xbENn?oc=5",
-   "source": "S저널",
+   "title": "우리은행, 우대조건 하나 고르는 적금 출시…최고 연 8% - 국제뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFY1l5Q2gxX0JRbFFfazlobHVpQklQWXFuRndyUjhLbUd6NDZqWjJIamxqZG1oWmRxVzhoVDdQRm9velIzVERidExNbmlWYVBYN1RBOWdJajcwc2IxV1gzd2hzZEtjdUE1eTExS1B3?oc=5",
+   "source": "국제뉴스",
    "date": "2026-12-01"
   },
   {
-   "title": "우리은행, 우대조건 골라 가입하는 ′우리 FIT 적금′ 출시 - KPI뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XZ1lnd2F2QjNwSHhLcE1XODVNVFFicUkwVVZzeG9kTHIwRjNpWVR0ejlsT1JaYlR1M3diVjNVV25LbnhIZWZzdGhxUWtYdDhUbnRN0gFTQVVfeXFMTldnWWd3YXZCM3BIeEtwTVc4NU1UUWJxSTBVVnN4b2RMcjBGM2lZVHR6OWxPUlpiVHUzd2JWM1VXbktueEhlZnN0aHFRa1h0OFRudE0?oc=5",
-   "source": "KPI뉴스",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "[금융 라운지] 우리은행, 우대조건 선택형 적금 출시…최고 연 8% - 굿모닝경제",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pY2VwS215VWs3V3BDd2lTcVRLTzdobUM2RVVxZTV1ZE93RGhoa0VFNDZhWHR0N3VidjB1ZnY3djRmUXozV1ZWZ1hJYjhHVUx1SU9XdW93S3NHUXcyd1MzTWpWM2ZpV0NDNld1VA?oc=5",
-   "source": "굿모닝경제",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "우리은행, 우대조건 골라담는 'FIT 적금' 출시…최고 연 8% - 더트래커",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xV2RhMDlfVnRLUkhhRzN3Qlh4aHdjLUs0NXppdGRfTzcyUm9Ed2kySkswdC1zbGhIM21jc2lKQi1fTWR4UTJZajlPenFEWWd0bzdkRmlWTWI?oc=5",
-   "source": "더트래커",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "우리은행, 우대조건 직접 고르는 '우리 FIT 적금' 출시…최고 연 8.0% - 일간투데이",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iRDlod2ZOMUVDNzlqMDF6YVFHTnFsNVcxNnhFa1hkWVZFX0dCd3dYMWxLajNxcHQ4QmNTUWlkeUd0Y3R2Z1dZS2R1OFNnOXMxUFhxQVNzTjNmXzNOeHBwUGpLY3VsX1F4SEU4?oc=5",
-   "source": "일간투데이",
+   "title": "우리은행, 우대조건 직접 고르는 ‘우리 FIT 적금’ 출시…최고 연 8% - 더퍼블릭",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93YWFfbGc3M3dvaURfTkhra2tTaC1FQzRDTU4zc1F0ZFFhZFZFMU12WU5Na3RmQndLNXhYU0FrVXB2SldHN2tPWTNGeWplbU9lTWV5clB2MnFJNk9SbU1sbC1MTWdJSEphTDlN0gFvQVVfeXFMTWdaemVGZklGYzhfT296Z2U4cTlxUVlnN2VDSjlGUkNJdFpoa3BrRFhqcWJhTnV2NkJvU1FUaVdobDYyN0kzWmZZVE5CNnRKZERnc0l1N3ZNUU05bVI0MEd3UjhjVHloV2pJaTItOHpz?oc=5",
+   "source": "더퍼블릭",
    "date": "2026-12-01"
   }
  ],
  "news_seen": [
-  "bf752133c32a19f8",
-  "23147b8f0c0b7ca5",
-  "e5097b1fc5a67950",
-  "e4fbc076f37d27d2",
-  "efd84400f3a04b66",
-  "0a1976c037d0a585",
-  "7af9fc22da475a49",
-  "a779330b87cd6efc",
-  "60a7f1e5103ffa3d",
-  "ccf4e1ab0abda6b7",
-  "203a5ddff10cb0ff",
-  "e95e69eed536f784",
-  "dc93ae2269bae1a0",
-  "dea5aaa33b85eb6f",
-  "325085f64112fcb3",
-  "c505aa0f306bc396",
-  "b74e54c09fb733e9",
-  "66eccef560704b69",
-  "972b2ad9e718ff6e",
-  "d102a7b9f13fea8a",
   "09c24480f4bdaf32",
   "da62c9a3c6dfe715",
   "ed935804999f0b32",
@@ -3413,7 +3393,27 @@
   "f186fd6c0d39e3ba",
   "9310060b66753838",
   "6226677067e08e9b",
-  "069c7b85569842cd"
+  "069c7b85569842cd",
+  "ec51cd21536e29ad",
+  "1a063d63f16e06c0",
+  "9ac3713d6178aab0",
+  "e303adbca532b49a",
+  "a53e35e64cd59127",
+  "fb1552a1ad7b781a",
+  "1420bc33503e6e13",
+  "269a7f495a228f25",
+  "7ae2720ac0456495",
+  "5503127df4fcfc1d",
+  "f760e174795b1213",
+  "97f58a0e532a8288",
+  "55a0f00c094f6af7",
+  "05d77abc41e53c27",
+  "1eb202d188bff7b8",
+  "55744965960396f6",
+  "4aa1d5d47c33550e",
+  "2bde41c986d91317",
+  "721eab22654dc001",
+  "fdc211ec2dc5d32c"
  ],
  "news_seeded": true,
  "news_products": [
@@ -3423,7 +3423,7 @@
    "norm": "골라담는적금",
    "rate": 8.0,
    "first_news": "2026-12-01",
-   "count": 18,
+   "count": 28,
    "articles": [
     {
      "title": "우대조건 하나만 맞아도 8% 이자…우리銀, ‘골라담는 적금’ 출시 - 재외동포신문",
@@ -3458,7 +3458,7 @@
    "norm": "우리FIT적금",
    "rate": 8.0,
    "first_news": "2026-12-01",
-   "count": 26,
+   "count": 30,
    "articles": [
     {
      "title": "우리은행, 고객 맞춤형 금리 혜택 '우리 FIT 적금' 출시 - 진일보 | 전남일보",
@@ -3493,7 +3493,7 @@
    "norm": "Sh플러스알파적금",
    "rate": 5.0,
    "first_news": "2026-11-30",
-   "count": 28,
+   "count": 30,
    "articles": [
     {
      "title": "수협은행, ‘Sh플러스알파적금’ 재출시 - CNB뉴스",
