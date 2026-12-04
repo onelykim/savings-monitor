@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 20:16",
+ "updated_at": "2026-12-04 16:44",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -1666,8 +1666,8 @@
      "save_trm": 12,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.46,
-     "intr_rate2": 4.26
+     "intr_rate": 3.47,
+     "intr_rate2": 4.27
     },
     {
      "save_trm": 24,
@@ -1684,8 +1684,8 @@
      "intr_rate2": 3.5
     }
    ],
-   "best_rate": 4.26,
-   "best_base_rate": 3.46,
+   "best_rate": 4.27,
+   "best_base_rate": 3.47,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EB%86%8D%ED%98%91%EC%9D%80%ED%96%89%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20NH%EC%A7%81%EC%9E%A5%EC%9D%B8%EC%9B%94%EB%B3%B5%EB%A6%AC%EC%A0%81%EA%B8%88",
    "first_seen": "2026-07-10",
@@ -2541,6 +2541,12 @@
  ],
  "news": [
   {
+   "title": "우리은행, 우대조건 직접 선택하는 '우리 FIT 적금' 출시 - 비즈월드",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pUUx5S2poQnI3VDdCVG5oa3UyVmNoVDlfYWxVYl9zSlN1SlhzbWJQOGc0X25VeHdBeXhjQV9IbVpZcDl2akNtYVJHVGRBeEE0dDhJZXhIeVZyQnA1RnJCZ0VpM0pIZ3RrbGc?oc=5",
+   "source": "비즈월드",
+   "date": "2026-12-03"
+  },
+  {
    "title": "우리은행, ‘우대조건 골라 담는 적금’ 출시…최고 연 8% - BI KOREA",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uSWx3cWhmcHoydVI2bTlmRnZTQVM5TUJiMTNvWmZPRmJKOHpFZ181TmZRVUhISF9pT2NoNXVhZHhneTF3c2Y0UGR5QTR3S0oxLXozVDM2QzRETzZJYkxmdU1BbnllUQ?oc=5",
    "source": "BI KOREA",
@@ -2605,16 +2611,9 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIYlFRZWZtQzVMb2RWZzdDaFVVZFJXc180a0JxXzNfM0V6eVNqT2hsSE5pcTBGbnJYTDUxU3kwUzdwSjdRTHdpcXE1ek5GNDgxbUpQbnlLd2JKbFdscnpjMm43SVlfYnBNb0FUb2x6SQ?oc=5",
    "source": "조세일보",
    "date": "2026-12-01"
-  },
-  {
-   "title": "우리은행, 예금금리 상향…최고 8% 적금 출시 - 팩트인뉴스",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IRW95cm5VWnl5V1RoOUxveFNIc2Y3TjNRdEN6S1gwOV9IVFktN3BZVlBJMDJMejI5WUJmMV9HN2JFY19rYUhveHkweVZORUYxVWRhTTViMXVOaU9Ydm1vWF9PVUxiZ2JXU3hjak9wRm_SAXRBVV95cUxQbXVvYk8yZ0lRTFRKaDJsWnZqQU95UjFfaXJXT2N0dDk0SG1BWHNUZ25pNkVtZGZKUXd2NFBLelZMdnRtSlJJZF9QaENYak5Vdmhmb3Vpd0tUYXBobDNYRW5pczdoWkZGbVRkbVZWcWhNb0NXZQ?oc=5",
-   "source": "팩트인뉴스",
-   "date": "2026-12-01"
   }
  ],
  "news_seen": [
-  "760203dd0529984a",
   "d9deec3584c767f0",
   "5f36ee41e6664e72",
   "0d5ca0694d9ac3c5",
@@ -3413,7 +3412,8 @@
   "2afcca9310f9ec41",
   "284d4c155d028a76",
   "76ddc97fd334008e",
-  "ba75f749b3703428"
+  "ba75f749b3703428",
+  "c7b56e9dd85c13bd"
  ],
  "news_seeded": true,
  "news_products": [
@@ -3458,7 +3458,7 @@
    "norm": "우리FIT적금",
    "rate": 8.0,
    "first_news": "2026-12-01",
-   "count": 31,
+   "count": 32,
    "articles": [
     {
      "title": "우리은행, 고객 맞춤형 금리 혜택 '우리 FIT 적금' 출시 - 진일보 | 전남일보",
