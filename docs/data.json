@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 11:27",
+ "updated_at": "2026-12-10 01:22",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -1666,8 +1666,8 @@
      "save_trm": 12,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.48,
-     "intr_rate2": 4.28
+     "intr_rate": 3.47,
+     "intr_rate2": 4.27
     },
     {
      "save_trm": 24,
@@ -1684,8 +1684,8 @@
      "intr_rate2": 3.5
     }
    ],
-   "best_rate": 4.28,
-   "best_base_rate": 3.48,
+   "best_rate": 4.27,
+   "best_base_rate": 3.47,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EB%86%8D%ED%98%91%EC%9D%80%ED%96%89%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20NH%EC%A7%81%EC%9E%A5%EC%9D%B8%EC%9B%94%EB%B3%B5%EB%A6%AC%EC%A0%81%EA%B8%88",
    "first_seen": "2026-07-10",
@@ -2541,124 +2541,79 @@
  ],
  "news": [
   {
-   "title": "하나은행, 내년 미성년자 적금 출시 예고...양띠 신생아에 특별 혜택 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nM3VQOG0yQkd4ZHN3OW9lNUV3aDN2dWUyRDRiZDd2eVBVY2FlOS1odVZZQ1M4UjNYRFhFVV96RFFUTFdQc01sdkJMZDE1MFN3Y2xDeFZoYU5GeUhx?oc=5",
-   "source": "뉴스핌",
+   "title": "하나은행, 미성년자 적금 출시 사전 이벤트 - 신아일보",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vYWIwQUdudnhwUlN5T1pyS1E0RVRQdlh5QVE5cG8xWU1yQjFOeHZDaXlSUlV4QjJudFFTT21MVXFsUFdUNHFCMTZUb3NpelE0WVh4bUthY2ZwOEVMbl9YY0ZRQWhCLWRfT0VELWFULXo?oc=5",
+   "source": "신아일보",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "하나은행, 2027년 미성년자 전용 적금 출시… 사전 이벤트 진행 - 안전신문",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qZE5PUktRcVJja3lzaGJvYzgzSkpnT3RhbXNISWxHTFFtYkE0ekFaamEyYy1XcXBVdjBfeU4xenltMFRwdmlGRENoV3QzSzJEbDUtTGlJZzYzSm12UE1zWThDd1dNSzFmOEhzblJzS2I?oc=5",
+   "source": "안전신문",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "하나은행, 미성년자 전용 적금 출시 앞두고 사전 알림 이벤트 - 중부일보",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zbXp4X3ZvZlhMdGlnRk5GWmhTUUJtV3F5aWZPbGFzTDhObnRpdTFCSkZEQmpZR1lVUkdpWVNfMW1ST2MxZEYxd3kzM2U3ZzM1NVlfZm8wLUVTNzZEdTFCcnpJZzNtSkRNamtMTm9icw?oc=5",
+   "source": "중부일보",
    "date": "2026-12-09"
   },
   {
    "title": "하나은행, 2027년 신생아 우대 적금 출시 전 이벤트 - 뉴스포스트",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KVkJyQ1QxQTh1TUFOWkdIdUVLclRpTnc0aE1BRngxVjIyclRvdDRISEJ3MmQ5bGR1WnJxZUI1VHcyZV9DX094SnNXOTlJNWU0Rk8ycDJkXzlJMXBVSWdYcFVHYlI3YTM0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCbDhZeHJPSEZpdUJUUDBCRU55OU9wOVR3Qm5veVBuOUszNWUzWXBFWFhMelo3U2YtaVdLOFNxOWVBcUxuVUtxM0tLTzRmTXI1NnJnXzRTTlB0RnZkT0pRWGhXTjJCY0lYQVE?oc=5",
    "source": "뉴스포스트",
    "date": "2026-12-09"
   },
   {
-   "title": "하나은행, 미성년자 전용 적금 출시 임박 - PRESS9",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JWGJULS14UXd5RGRUeDZWWl8xeUFZQUpNdE1NMDM1Uk90QUZiYkRHczBhaVVwdFgyQkNnbmgzeXlsVktXcEtfbEtNREthbVl3dFBSOC1VeHJvcDh3WkpzdXZremI?oc=5",
-   "source": "PRESS9",
+   "title": "하나은행, 2027년 신생아·미성년자 위한 적금 출시 - 뉴스락",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WZUFBcXhCb1JSZklRVnJISGFZU3RKZEpWUFFzbGdmNF9pcmR1OHMwT1UxQXJRVW5KZ1kwNHpVbGFkdTdmOUhTWURDZE1SckZ1RDhvQktnM3pCQjl0ZWQxRGhMSlQwbllrUTBpQQ?oc=5",
+   "source": "뉴스락",
    "date": "2026-12-09"
   },
   {
-   "title": "하나은행, 2027년 양띠 신생아 전용 적금 출시…사전 알림 이벤트 - 이지경제",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92X2g5M1daZm9KbGw3NGhHWmg3NFBkNG5OZmxrUGxUWTN6NVVXM0tWNTNBQjYxYmQ2ZHJhNlJwUThLSEVGMVc1clhhQmVUbG5fWXlNZ1F5ZExrcHhGZlBHMzhyNE90TUJpQl9wSGFn?oc=5",
-   "source": "이지경제",
+   "title": "하나은행, 미성년자 전용 적금 출시 앞두고 사전 알림 이벤트 - 이로운넷",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jVGxXcDZ5OWJ3cXp2d0htbzRzWEpTTFNBNUpDQzh5VC1JSVR6NC14Uk95SlFMRjVXZFNJODZkOGpXZ0ltdzZBeFIwbkl4QkI1cXlnSDJVdG1lSlFaeEFPNllaTzFsQQ?oc=5",
+   "source": "이로운넷",
    "date": "2026-12-09"
   },
   {
-   "title": "하나은행, 2027년생 양띠 아기 전용 적금 출시…사전 알림 이벤트 진행 - 워크투데이",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RcmNtSGJpRHVsVDVHM1ZId05vcUNiTDlhVkloS3V6bVJ1WEtWR285VXY0andVZlRaR0VKZTU4c1NKY0ZMeGpzR01uQVl2TnNDWHctTU1uVmxvZ25Lb3JyRlAwamgtbDRWLXJYVA?oc=5",
-   "source": "워크투데이",
+   "title": "하나銀, 내년 1월 미성년자 전용 적금 출시..사전 알림 이벤트 - 한강타임즈",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxaS1KNmlIc2lTUzBDYUl4Q2ZGNUd3cTUzcUtwMl9OMmtlbnBMT0lYZHU0VURXZHFwREJuVV9MTXVHY2laUnZkTGJTTGdGRHRoRDZqbjJ1MV9VQW9yMmVGRlBmTjJsV2hIRkVN?oc=5",
+   "source": "한강타임즈",
    "date": "2026-12-09"
   },
   {
-   "title": "하나은행, 미성년자 적금 출시 앞두고 사전 알림 이벤트 - 포인트데일리",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4za2d5Z0hyQ0puOUxSNmhnVEt1SWNIMHlMZXdWVS04bGY5NC1kcGVZVEhsdl9mR2JtQ0lhYU9DS0J6Q2JEaThnTjBEd3c2RzlyeGlIWTJ2RzVrMFJZZlh6OG9YT2EtNldud0ZodHU0TkfSAXRBVV95cUxPSVRrUE9XSWZQaUY4MEJMSTIzckRfT3hPRVVZbU8wRjFqZEtXTjNJNWlKTG5EWUE5QzBsdGNUYWo0VnI0UEEtM0RoUWpkbWdPQk5tY0k0aXRPMWNVbVQyamwyQVZDTFRsSDMyaEdtWFlhNkFQLQ?oc=5",
-   "source": "포인트데일리",
+   "title": "하나은행, 2027년 신생아·미성년자 위한 ​ 맞춤 신상품 적금 출시 알림 이벤트 - 오늘경제",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95T3BhREtpVno3WlNrcGxCMGNMT0dqOUhQWWx0bndEem1HWWlHYjQwbWM4Ty0zNUpWQTBYX0ZjVXI0SUtmeUFpRmhuUGpfaVFFVWsxcUF0dzhISFU4amRCVFdOT0wzUGNfNldvQlVyUVNPTHc?oc=5",
+   "source": "오늘경제",
    "date": "2026-12-09"
   },
   {
-   "title": "하나은행, 신생아 우대적금 내달 출시…사전 알림 이벤트 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SbDFGZ1Qta2ZhRzl4bFhYNG5qeDRSNkVfLTZwZ2sxcVp6bnEwSGpRUF9sTmZ2RlYtM2t1M3BvVU1vdks4bTdaakIwbWlmdmlDT0ZIakxLME9lc29sUHpYSNIBeEFVX3lxTE5ISGZ3VlBsVFN3RllNNE5UQkdYUEF6MmFZVk5DOU51VE1ZTlh5WDBocEZTeDBFMTFMYS1lTTd3OW4wNGJDeDBWakh6ZEpjT3I5ODdZRS1oWXFhd1ZSOVctZ1R3REpyeFFSRkZPM2hWa1BFc0Q5UHBnRQ?oc=5",
-   "source": "뉴시스",
+   "title": "하나은행, 내년 1월 미성년자 전용 적금 출시…신생아 우대금리 - 비즈니스플러스",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zaHNnY0VOeVhtMUZ4RnQzTktfdmFSQWU4MF9zdTlRZVFuejk2dy10UGs4WGlZSURZNi1WNmMtaDhwSUh2ZkhaZ05iVm55NGNZaE8tbjlRZTEwd0FDMnk3X1FubVRROEVXaXpaTlZtTQ?oc=5",
+   "source": "비즈니스플러스",
    "date": "2026-12-09"
   },
   {
-   "title": "2027년 태어나는 우리 아이 첫 적금…하나은행, 신생아 전용 상품 출시 예고 - 뉴스퀘스트",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wX3U3bnlOMXdmekZxVHpiOWtNejFDelp1U081WUU0YjZXOXhBbEs0a2JEUXRkX1RzUWpHTFhZR3JwUVdnS1hpS18zUi1RZVBrV3FEZlBYSFd4T0FqeHZhRksxNFRPYTduZXY1MG5IUQ?oc=5",
-   "source": "뉴스퀘스트",
+   "title": "하나은행, 2027년 신생아 적금 출시...미성년자 고객 유치전 '후끈' - 초이스경제",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83SHNzZm5BaWZhVzk2bFdINHU1TUJYdjcyNm8taUdRMzZvT3QwZ3B0Mm03ZF9mblQyUzRQNDVpNy1VaUxueEJUUlB4aFF3QW5uQi1VVVBuUzFZd21tWW9uYV9BN3d0ZnBMOTJsTzlTRTLSAXNBVV95cUxQTk1fek93SHc5ZkpNUGJYUnlub1ZJNWRjaU45UHA5eHVKSWdCRWtZQmVIaUF6NkZPc2RjekZVVG9US3hOc2R1Zk4tN3REcGJoendVM3g4NGtmdnV0SElQV0ZaT2xBSEFpenhBclozRVhybnJn?oc=5",
+   "source": "초이스경제",
    "date": "2026-12-09"
   },
   {
-   "title": "하나은행, 2027년 신생아·미성년자 위한 ​ 맞춤 신상품 적금 출시 사전 알림 이벤트 진행! - 내외일보",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15clRKWVQtOGVxd0xnSlpKMUJfWFF6TnlTU2luNnFheWh2Wll1R0x6SWw4WmtDX1h3YlhRdGdTNV8td0t5TjEyMlZvZmdjU0ppcE9oUkJFZ1dxeUdlVmxBeFR0VngwTFlnVFNZY21KQQ?oc=5",
-   "source": "내외일보",
+   "title": "하나은행, 2027년 신생아·미성년자 전용 적금 출시…사전 알림 이벤트 실시 - Korea IT Times",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jY3dVcFFRYWhXamJHN3VyZGk4Z09BVjBOUzgtZk8tbEZXeF8wZDFiQ0I1T2ZjQ3ZaYmY0QVRwYUsySWdZY2EyejFXRDI5RzRyTC1XNE5WelBrSkVDdGtYN3dZNkJNWVBMNE1xcC1TS2o?oc=5",
+   "source": "Korea IT Times",
    "date": "2026-12-09"
   },
   {
-   "title": "하나은행, 신생아 우대적금 내달 출시…사전 알림 이벤트도 - 아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPekZlV3ExWENoVXRFajVIWXFMZ3pOY19MX0gzT21aVjl6Z19VUXZwc0NJWVZIUThucGlCb3VaV0FkS2o2c0NGVHZMeVVIYnMwV2Z2dm9xMENJcnFSNFBqMw?oc=5",
-   "source": "아시아경제",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "하나은행, 2027년 신생아·미성년자 위한 적금 출시 앞두고 사전 알림 이벤트 진행! - Queen 이코노미퀸",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MdGJydVFILTlXVi1WZEdXNmJ6bHRlOVpLMGx2c2VQOEgzWkpZQlVuS3NGTEQxYkVXdUVqYklVMWpPQTdVSThtSnBGcmZRclVVc29qN0xKb2psMC1KZ0hGVWYtVkczRWZ6dUE?oc=5",
-   "source": "Queen 이코노미퀸",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "생애 첫 금융 생활 여는 미성년자 특화 상품 나온다…하나은행, 내년 1월 ‘양띠 신생아’ 맞춤 적금 출시 - 더페어",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DTjdreFhOYzJrUXNVekkwcUhPTkJPVXdzZlJGRlNNUjJEVmY3OFRQTGd4eHIwT0dlcnRVaGZaeDNac3RQX1VfNjRFUTVvSnU2T0NISUFxNVlwM25FVGlBTTQtZTRudkdEQ283TFFMSGfSAXRBVV95cUxOUGljdVBYdUFxbTlDOTB5dmpkdWVXa1JQWW5TYzdDVHVrSDd1cURvMnhIQzk2YUFoSHFIem5LbVc4R3d0aDdnZ3JHUDFaYmlMX1RHeF8zZEtIYVJjQUIwckE3ZHd6RURCX2hpcGJFUm5ObXlnUQ?oc=5",
-   "source": "더페어",
+   "title": "하나은행, 내년 1월 미성년자 전용 적금 출시 - 아주경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1ckFQeW5DSjkyZmx3aWRnQlhlanlmemhRS1Z0Nk1tMnRUV2tjcWtnbUxTcnFhZzJ2RllXNms3UmNrUnRVUzVJNmRCMEpMUzlRUlFfSUJRdmRUd9IBWEFVX3lxTE56ZjI5YlY1N3J4Vm9JWm1KTV9Hdi1jbzJsWm9nS0ZIV0tlQ014aVRqbHJ1ZHEtbERBNmJoQnk4MVJqMTdFRUZjZHhHN0xLQ1VNRVZUbVJCS24?oc=5",
+   "source": "아주경제",
    "date": "2026-12-09"
   }
  ],
  "news_seen": [
-  "04b3feba80ef59b7",
-  "807e647ecb1ec2dd",
-  "9d19c5ed607a0355",
-  "39b31c140ca1a370",
-  "b81b7cabaf2e2812",
-  "199d942c1367037c",
-  "fbc9c5e19916db59",
-  "ba4f118b17ebb907",
-  "3706dcda1441847d",
-  "77b54f8f0807b1de",
-  "9c96498ea7edd135",
-  "40630249853e8d5f",
-  "1e3d0d63d5ba307d",
-  "b1a80797d285b137",
-  "11478b2a2c344935",
-  "ae7d50fe7daee9a6",
-  "c088e1844dcdaa6e",
-  "f584f4716bca2ba1",
-  "7d581e549912f7a4",
-  "d433c6a164d50995",
-  "55fe9d2b48063f7f",
-  "e4ed5865c767a349",
-  "9161dc9edbfbaf2a",
-  "2bc4c312ed9cce9a",
-  "967cb600dcd69e3b",
-  "b919d6cdd9395cdd",
-  "792bb7f7840f796c",
-  "6369194a5867b2b9",
-  "617f7a0b0b803507",
-  "d195a42f3275bb89",
-  "009ad44c4b963ef2",
-  "b78992597bf8c491",
-  "fbf4d98a85727450",
-  "e27d1d9931fd8c1f",
-  "8456c1a3319e7795",
-  "d430088f777a57c7",
-  "801a820f47d13b97",
-  "cae405571601856f",
-  "06bb701d96800c73",
-  "7e2f3a04181b6418",
-  "2309c45517a306a6",
-  "f013a858120db700",
-  "2a59067babb82749",
-  "818df75e92c620bc",
-  "c8a2530cf085e295",
   "89fc73485e56d0ed",
   "3f77383bfd363119",
   "3954e274af9c1a0c",
@@ -3413,7 +3368,52 @@
   "bcdd4ba3532531d7",
   "a61ed4a7d4850676",
   "3982a0e3ac4e2323",
-  "a6acb39a011c4b03"
+  "a6acb39a011c4b03",
+  "90d5acc7bf85ebac",
+  "7d5b500a60ce2c50",
+  "6dd4946be09d0b49",
+  "a5e4c65d0f629356",
+  "71b6ca76e1da295f",
+  "60e43ed5ad66a356",
+  "f69e555478cd4da2",
+  "a7407f2147339ac9",
+  "e6e4d872c734cb41",
+  "d3e5de8aa2ca8062",
+  "cd6c361b750d9819",
+  "d83b6e039b3e0b8a",
+  "42af64fecd35048d",
+  "ad3affc48ad6c670",
+  "5fe1b93539824ddb",
+  "5ed4433e26eeacf3",
+  "6d54042e4f3d5c96",
+  "186149ddab299f06",
+  "a80082548e66cdf9",
+  "39e1910ecfd58169",
+  "cd2cb88ea8b74cdb",
+  "8df37d5f7f10ae5d",
+  "d3ffc669fcea286a",
+  "d589e38a3a4048e4",
+  "81153db10f0123f5",
+  "c40c62be0eda0964",
+  "3654484beaecca98",
+  "b29a43221bfbc3d2",
+  "903f1f65761de74c",
+  "5043497899f7ccb9",
+  "0c064bf5d45ce0f4",
+  "b2ed0c4a1a44d2e9",
+  "3675ad767927b39e",
+  "b54ff331859f3f3b",
+  "546fed134a0fbfef",
+  "e8d8b6003752119d",
+  "3ff28817a6cd9c31",
+  "e26afabbecece555",
+  "c2f41825d9e5db25",
+  "8961022ceb2dac6c",
+  "d477862b5796e23c",
+  "d7a1616f1ca1d424",
+  "18c048625569952f",
+  "b9ab9697b17596b9",
+  "1c0da3b6b3439c64"
  ],
  "news_seeded": true,
  "news_products": [
@@ -3423,7 +3423,7 @@
    "norm": "우대적금",
    "rate": null,
    "first_news": "2026-12-09",
-   "count": 4,
+   "count": 5,
    "articles": [
     {
      "title": "하나은행, 신생아 우대적금 내달 출시…사전 알림 이벤트 - 뉴시스",
@@ -3451,6 +3451,29 @@
     }
    ],
    "in_disclosure": true
+  },
+  {
+   "bank": "하나은행",
+   "name": "신생아·미성년자 적금",
+   "norm": "신생아·미성년자적금",
+   "rate": null,
+   "first_news": "2026-12-09",
+   "count": 2,
+   "articles": [
+    {
+     "title": "하나은행, ‘신생아·미성년자 적금’ 출시 사전 알림 이벤트 - 이뉴스투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zZ1pDc3RmMHV4S3A3TlkzVDlnMGdab1E3YVRhZFJ4WkwwcnZXc0lOT1hsZ0hXb0VFMjl4RjdYNHpFNmFCY1M4RGdqdGVwLVdpeFBla3hZY1FkWUhNMG14Q25GUjctS0JPQ0U0cG0zZzPSAXRBVV95cUxNM1dKZUl5UlFqX3hrTVBoYWp5LVBXRk14S2JFZ2lCa0ZLejlYN2Z5bjBwclZFcG1DZWd3WUx3M3BMaXBha1MtX0pmTmJ6ekF6c3hEN1M3dXEyNW94X2dLRDZUR1BWNWx2LTcwbmJScEYzTEFQVA?oc=5",
+     "source": "이뉴스투데이",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "하나은행, '신생아·미성년자 적금' 출시 사전 알림 이벤트",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502728",
+     "source": "네이버뉴스",
+     "date": "2026-12-09"
+    }
+   ],
+   "in_disclosure": false
   },
   {
    "bank": "IBK기업은행",
@@ -3481,7 +3504,7 @@
    "norm": "IBK디데이적금",
    "rate": 13.75,
    "first_news": "2026-12-08",
-   "count": 5,
+   "count": 6,
    "articles": [
     {
      "title": "IBK기업은행 'IBK 디데이 적금' 출시...최고 연 13.75% - 핀포인트뉴스",
@@ -3533,7 +3556,7 @@
    "norm": "e에너지적금",
    "rate": 8.0,
    "first_news": "2026-12-07",
-   "count": 30,
+   "count": 32,
    "articles": [
     {
      "title": "iM뱅크, 친환경 특화 'e에너지 적금' 출시…최고 연 8.0% - 매일경제 마켓",
@@ -3958,23 +3981,6 @@
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MWl9kNE56SU1ydnowQXdTc0Z2QzlpdnVkVGdSTGdFa3k0UXdTVzd5cmgyQ1pDSUh1aWcyZm5KbFJnVGxhUUVodUlFMnNad2xpeUs3c2ZydVZjZUNWUGthZFJCRnJlZE1GWHpF?oc=5",
      "source": "BBS불교방송",
      "date": "2026-10-30"
-    }
-   ],
-   "in_disclosure": false
-  },
-  {
-   "bank": "수협은행",
-   "name": "Sh해양플라스틱Zero!예·적금",
-   "norm": "Sh해양플라스틱Zero!예·적금",
-   "rate": null,
-   "first_news": "2026-10-29",
-   "count": 1,
-   "articles": [
-    {
-     "title": "Sh수협은행, ‘Sh해양플라스틱Zero!예·적금’ 등 해양특화 상품 2종 리뉴얼 출시 - 어업in수산",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpY0FPdTlGSU5YLWJja2pLUUJHa191c2t6WUpjSXozdlBpN3RxdVFFcEhRTjhWXzR1ZVNPVVIxUDJHNm55bTU1ZEZwR3hNQTZ3eWZBeFZCRWtIUDhTdTRPTGFSd19ESUp4T3FIdW9fMA?oc=5",
-     "source": "어업in수산",
-     "date": "2026-10-29"
     }
    ],
    "in_disclosure": false
