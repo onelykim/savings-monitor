@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 01:30",
+ "updated_at": "2026-12-09 11:27",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -2541,108 +2541,79 @@
  ],
  "news": [
   {
-   "title": "기업은행, 최고 연 13.75% 적금 출시 - 아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pdlpHRmQ0RkhGanZ1a3BuSTRhZzZrNWNtY29KZWVjVElkZEpDY0N2dHRBYUo1dmdFS2lYY2xSQlNHTzNMTkppSjRZbVZBa1hzQW5ZMnQtd0dPSDBFemNLVQ?oc=5",
+   "title": "하나은행, 내년 미성년자 적금 출시 예고...양띠 신생아에 특별 혜택 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nM3VQOG0yQkd4ZHN3OW9lNUV3aDN2dWUyRDRiZDd2eVBVY2FlOS1odVZZQ1M4UjNYRFhFVV96RFFUTFdQc01sdkJMZDE1MFN3Y2xDeFZoYU5GeUhx?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "하나은행, 2027년 신생아 우대 적금 출시 전 이벤트 - 뉴스포스트",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KVkJyQ1QxQTh1TUFOWkdIdUVLclRpTnc0aE1BRngxVjIyclRvdDRISEJ3MmQ5bGR1WnJxZUI1VHcyZV9DX094SnNXOTlJNWU0Rk8ycDJkXzlJMXBVSWdYcFVHYlI3YTM0?oc=5",
+   "source": "뉴스포스트",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "하나은행, 미성년자 전용 적금 출시 임박 - PRESS9",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JWGJULS14UXd5RGRUeDZWWl8xeUFZQUpNdE1NMDM1Uk90QUZiYkRHczBhaVVwdFgyQkNnbmgzeXlsVktXcEtfbEtNREthbVl3dFBSOC1VeHJvcDh3WkpzdXZremI?oc=5",
+   "source": "PRESS9",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "하나은행, 2027년 양띠 신생아 전용 적금 출시…사전 알림 이벤트 - 이지경제",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92X2g5M1daZm9KbGw3NGhHWmg3NFBkNG5OZmxrUGxUWTN6NVVXM0tWNTNBQjYxYmQ2ZHJhNlJwUThLSEVGMVc1clhhQmVUbG5fWXlNZ1F5ZExrcHhGZlBHMzhyNE90TUJpQl9wSGFn?oc=5",
+   "source": "이지경제",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "하나은행, 2027년생 양띠 아기 전용 적금 출시…사전 알림 이벤트 진행 - 워크투데이",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RcmNtSGJpRHVsVDVHM1ZId05vcUNiTDlhVkloS3V6bVJ1WEtWR285VXY0andVZlRaR0VKZTU4c1NKY0ZMeGpzR01uQVl2TnNDWHctTU1uVmxvZ25Lb3JyRlAwamgtbDRWLXJYVA?oc=5",
+   "source": "워크투데이",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "하나은행, 미성년자 적금 출시 앞두고 사전 알림 이벤트 - 포인트데일리",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4za2d5Z0hyQ0puOUxSNmhnVEt1SWNIMHlMZXdWVS04bGY5NC1kcGVZVEhsdl9mR2JtQ0lhYU9DS0J6Q2JEaThnTjBEd3c2RzlyeGlIWTJ2RzVrMFJZZlh6OG9YT2EtNldud0ZodHU0TkfSAXRBVV95cUxPSVRrUE9XSWZQaUY4MEJMSTIzckRfT3hPRVVZbU8wRjFqZEtXTjNJNWlKTG5EWUE5QzBsdGNUYWo0VnI0UEEtM0RoUWpkbWdPQk5tY0k0aXRPMWNVbVQyamwyQVZDTFRsSDMyaEdtWFlhNkFQLQ?oc=5",
+   "source": "포인트데일리",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "하나은행, 신생아 우대적금 내달 출시…사전 알림 이벤트 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SbDFGZ1Qta2ZhRzl4bFhYNG5qeDRSNkVfLTZwZ2sxcVp6bnEwSGpRUF9sTmZ2RlYtM2t1M3BvVU1vdks4bTdaakIwbWlmdmlDT0ZIakxLME9lc29sUHpYSNIBeEFVX3lxTE5ISGZ3VlBsVFN3RllNNE5UQkdYUEF6MmFZVk5DOU51VE1ZTlh5WDBocEZTeDBFMTFMYS1lTTd3OW4wNGJDeDBWakh6ZEpjT3I5ODdZRS1oWXFhd1ZSOVctZ1R3REpyeFFSRkZPM2hWa1BFc0Q5UHBnRQ?oc=5",
+   "source": "뉴시스",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "2027년 태어나는 우리 아이 첫 적금…하나은행, 신생아 전용 상품 출시 예고 - 뉴스퀘스트",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wX3U3bnlOMXdmekZxVHpiOWtNejFDelp1U081WUU0YjZXOXhBbEs0a2JEUXRkX1RzUWpHTFhZR3JwUVdnS1hpS18zUi1RZVBrV3FEZlBYSFd4T0FqeHZhRksxNFRPYTduZXY1MG5IUQ?oc=5",
+   "source": "뉴스퀘스트",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "하나은행, 2027년 신생아·미성년자 위한 ​ 맞춤 신상품 적금 출시 사전 알림 이벤트 진행! - 내외일보",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15clRKWVQtOGVxd0xnSlpKMUJfWFF6TnlTU2luNnFheWh2Wll1R0x6SWw4WmtDX1h3YlhRdGdTNV8td0t5TjEyMlZvZmdjU0ppcE9oUkJFZ1dxeUdlVmxBeFR0VngwTFlnVFNZY21KQQ?oc=5",
+   "source": "내외일보",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "하나은행, 신생아 우대적금 내달 출시…사전 알림 이벤트도 - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPekZlV3ExWENoVXRFajVIWXFMZ3pOY19MX0gzT21aVjl6Z19VUXZwc0NJWVZIUThucGlCb3VaV0FkS2o2c0NGVHZMeVVIYnMwV2Z2dm9xMENJcnFSNFBqMw?oc=5",
    "source": "아시아경제",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   {
-   "title": "전기 사용량 줄이면 최고 연 8%…iM뱅크, ‘e에너지 적금’ 출시 - 이코노미스트",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BVTQwV1Z0aXFyVmt4aEw0YkRhMW9OcTlaWEl5N0R2dkc4YS1Rel9NcWZiVjdDbTJGNXdaempRelZ4cFRRekZKM1Y5WnFxeHBrOXF0bWx6cnE4bEN4SElyUDh3?oc=5",
-   "source": "이코노미스트",
-   "date": "2026-12-08"
+   "title": "하나은행, 2027년 신생아·미성년자 위한 적금 출시 앞두고 사전 알림 이벤트 진행! - Queen 이코노미퀸",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MdGJydVFILTlXVi1WZEdXNmJ6bHRlOVpLMGx2c2VQOEgzWkpZQlVuS3NGTEQxYkVXdUVqYklVMWpPQTdVSThtSnBGcmZRclVVc29qN0xKb2psMC1KZ0hGVWYtVkczRWZ6dUE?oc=5",
+   "source": "Queen 이코노미퀸",
+   "date": "2026-12-09"
   },
   {
-   "title": "IBK기업은행, 크리스마스 이벤트 적금 출시…최고 연 13.75% - 펜앤마이크",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OREVRRmVCTFM5Y1lwVWtDcFdFWWh4UVkteUtYcGJ1eEhaam1VYW1ObWV5MWhzOXhnR25HczcwWFJfQnZxTUV2dGVGTGc2RGdkWUxHclkwOVJXZl9wa195Rmk4Q2x0MUdlQ0NZ0gFvQVVfeXFMTTF4b1JQRmpiSmtHemxLeDNBNjIxb2pGcnN2aUVuNHpiS25oWEdnVklhOWRKa0Nwb09YSktmbUdaWEEwcWYwZjZmVmlKUmFLSU12aEhtX1NqYUpITzhydVg5emF1Z3JIVzVham1mb29n?oc=5",
-   "source": "펜앤마이크",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "홍성군자원봉사센터·홍주신협 우대금리 적금 출시 - 충남내포뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlX3MtWUNCWVRSOTcwWF9IN2Y4VTdZci02VTFZUmUxLXFabTIwdVBLWGlCV0ZISFVCUkl5T1d2VS1SMU1iMG9ERlBxbWZSR1phSGlrQUVMTEtRX0RKZnh0U2pEOFlhNHZqZUpEdzFR?oc=5",
-   "source": "충남내포뉴스",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "IBK기업은행 'IBK 디데이 적금' 출시...최고 연 13.75% - 핀포인트뉴스",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FZXJSQnY4RkxkckhEYl9tUTFTRUNFS2M5S3dzYmtEeXV3dG42OWZxaUgwNmExTy1HYkVuTXBSSEcwYVBnSTRyMTRzNVV4bnptOXdxZkk5MmstcmlUSUpWUlJqWk5DYTFvR25ZeGF3dFpxdVlpTzFj0gF3QVVfeXFMTkVlclJCdjhGTGRySERiX21RMVNFQ0VLYzlLd3Nia0R5dXd0bjY5ZnFpSDA2YTFPLUdiRW5NcFJIRzBhUGdJNHIxNHM1VXhuem05d3FmSTkyay1yaVRJSlZSUmpaTkNhMW9Hbll4YXd0WnF1WWlPMWM?oc=5",
-   "source": "핀포인트뉴스",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "IBK기업은행, 연말 적금 이벤트 진행...은행권, 특판상품 '각축' - 초이스경제",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43aFRnc1lUbnNrVDh5aE93R3lIOWJVVllDMGlENklIdE1wczRPSHFhbWtjWGRnUGlKVE9tenZUeGJnd1p4d2M4ZWtJVUEwQnRlbUxHMWF6Vl9kVEFDaGRVRTVqSGhyWEJ0MzgzS0dOejLSAXNBVV95cUxQQmsxdGdPVmZIZ0J6c0d5NEwwQWQtWnZHaVRrdWpwaTB0dlRXNkFwR2VBV0NLX2IyUHNRbVcwU0VOSVRWRnNOem9aQlU3ejRvZlU1Mmg3YWFQbWU5OVl1bHVCNkk5N0h3Ty1TVk8wTzVxN1M4?oc=5",
-   "source": "초이스경제",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "IBK기업銀, 최고 연 13.75% D-day 적금 특판…1만좌 한정 - 메가경제",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aTXd4R3ZyOElENWgtckVKU0w5RzJyMEhHd2RVeFlQS015OGlGRWZFRkVfTFBfbWpIdllIS2FSVGwwWnBfRzJSMHZNZzN3RnZVUUlhVlB1V2ltSTF0ejRoanhhOUZDVmZ6YWpmQkRzY0gyZTJn0gFyQVVfeXFMTnRxX2xxMXRSMmN3SVdiLThWQ0pqbkpnX2lkZjJ1QmhKSnZkckZ1LUM0bEVLVzgyTG11aC1jM3FVaDVjdG0wYy1Cd3F4VVVibjlHQ3hqSzdVRUJBRXJNYjZnTnQxRml6aG9TQUZRcHZjSXh3?oc=5",
-   "source": "메가경제",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "IBK기업은행, 연말 적금 이벤트 진행...은행권, 특판상품 '각축' - 초이스경제",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCazF0Z09WZkhnQnpzR3k0TDBBZC1adkdpVGt1anBpMHR2VFc2QXBHZUFXQ0tfYjJQc1FtVzBTRU5JVFZGc056b1pCVTd6NG9mVTUyaDdhYVBtZTk5WXVsdUI2STk3SHdPLVNWTzBPNXE3UzjSAXNBVV95cUxQQmsxdGdPVmZIZ0J6c0d5NEwwQWQtWnZHaVRrdWpwaTB0dlRXNkFwR2VBV0NLX2IyUHNRbVcwU0VOSVRWRnNOem9aQlU3ejRvZlU1Mmg3YWFQbWU5OVl1bHVCNkk5N0h3Ty1TVk8wTzVxN1M4?oc=5",
-   "source": "초이스경제",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "“20일간 출석체크하면 연 12.25%, 최고 13.75%까지”…IBK기업은행, 크리스마스 특판 적금 이벤트 - 더게이트",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpS2lsM3Z5T3MyVEJRVGRNSldxSFdINXhCdERZc1lOZUNWYm9TWHN5Snh4c0t3RjNURTIxNmpTbktKYkpLM19uZjFkbndoUkRrRFdCTnVpckE2dTMyVDFNMTRrUllqSE5tOGfSAWxBVV95cUxNajZVU0tYbnZNZ1FId3I4Z2dfazFObDFpb1BmTktEMi1NWEFUYmVVQ2NuZHMxeGVQVThsTXVzdVgyNWZRZ2dtc2ZPS0VsX2VxRy04Njd3dk5TZTRlamR0WThFWi1lRUlpWkM0TDE?oc=5",
-   "source": "더게이트",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "IBK기업은행 'IBK 디데이 적금' 출시...최고 연 13.75% - 뉴스인사이드",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KQzNxcmZ6Z1NHZ3gzak1fOXRMSmpBTGp2bHFZdHl3M2NtTkJWVG1mMmE1aFcxdkliRGd1dk04VlpENmdmM05jUnFQVHdQRVZ1OUQ0SHhTVElNN0RMTVFUQ1ZxdFQyWkN4VkE2cG5B?oc=5",
-   "source": "뉴스인사이드",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "IBK기업은행, 크리스마스 이벤트 적금 출시…최고 연 13.75%",
-   "link": "https://www.pennmike.com/news/articleView.html?idxno=133817",
-   "source": "네이버뉴스",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "기업은행, 최고 연 13.75% 적금 출시",
-   "link": "https://view.asiae.co.kr/article/2026120814095822507",
-   "source": "네이버뉴스",
-   "date": "2026-12-08"
+   "title": "생애 첫 금융 생활 여는 미성년자 특화 상품 나온다…하나은행, 내년 1월 ‘양띠 신생아’ 맞춤 적금 출시 - 더페어",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DTjdreFhOYzJrUXNVekkwcUhPTkJPVXdzZlJGRlNNUjJEVmY3OFRQTGd4eHIwT0dlcnRVaGZaeDNac3RQX1VfNjRFUTVvSnU2T0NISUFxNVlwM25FVGlBTTQtZTRudkdEQ283TFFMSGfSAXRBVV95cUxOUGljdVBYdUFxbTlDOTB5dmpkdWVXa1JQWW5TYzdDVHVrSDd1cURvMnhIQzk2YUFoSHFIem5LbVc4R3d0aDdnZ3JHUDFaYmlMX1RHeF8zZEtIYVJjQUIwckE3ZHd6RURCX2hpcGJFUm5ObXlnUQ?oc=5",
+   "source": "더페어",
+   "date": "2026-12-09"
   }
  ],
  "news_seen": [
-  "34b69bbdd13b72d1",
-  "d76d29344aecb3c6",
-  "7bbe6a978b1e5eb9",
-  "fce990f33de54679",
-  "cf413df9453c1415",
-  "24f172592cc5f8e8",
-  "3bc3fbd169261f3d",
-  "4a6724436e213711",
-  "2ac1d6c523689b5b",
-  "c9136b56d741479a",
-  "4f7bfe47b6a15bab",
-  "a563a5db382ea025",
-  "aa85b1c7284ee1d3",
-  "78789480c4b0ec8e",
-  "0cb4ed5da3178579",
-  "abdfd5f1f10cb786",
-  "2b08cb34abde9a0f",
-  "6ef041a3c6c935ae",
-  "dc210608bd813289",
-  "b2ab8ed8be46b4a8",
-  "750fd4f9b8749682",
-  "f330953281bd19b2",
-  "d8d8e64642d87315",
-  "7b3f813b2c404813",
-  "80d85c10832274a9",
-  "5525f8306eb2b723",
-  "e584c7d11db43828",
-  "d8d94874405784d9",
-  "4f946b04744bb658",
   "04b3feba80ef59b7",
   "807e647ecb1ec2dd",
   "9d19c5ed607a0355",
@@ -3413,10 +3384,74 @@
   "7dc82b8f166b4050",
   "0afefef284a6f59d",
   "427d28133a6788db",
-  "bca57969448c32c3"
+  "bca57969448c32c3",
+  "0af4dd42fca571bf",
+  "c3884d05986d61ac",
+  "22728c0be7c8d69e",
+  "1457eefc58c932ad",
+  "f49acf6284bee792",
+  "c239d196d6748ffa",
+  "f68601f86ad31e41",
+  "0f6b09d420609209",
+  "d04a517c2c635184",
+  "148ed281e460e115",
+  "8238cd94a3f9c91b",
+  "95eb82de8c141d87",
+  "5757a07aad775fb0",
+  "721bfa74d4f7d504",
+  "844c3d8e77b8f8f6",
+  "56eaa167f1aff2c5",
+  "244a82ca9dcfe030",
+  "740254388fe6f438",
+  "908bcf2e8e5a7f30",
+  "ab5343800f6ae0a5",
+  "3c8929867428b572",
+  "f217d6df763b4ae6",
+  "f2923848503f6c6a",
+  "33215b4654344fb3",
+  "96253b7eea0fd22d",
+  "bcdd4ba3532531d7",
+  "a61ed4a7d4850676",
+  "3982a0e3ac4e2323",
+  "a6acb39a011c4b03"
  ],
  "news_seeded": true,
  "news_products": [
+  {
+   "bank": "하나은행",
+   "name": "우대적금",
+   "norm": "우대적금",
+   "rate": null,
+   "first_news": "2026-12-09",
+   "count": 4,
+   "articles": [
+    {
+     "title": "하나은행, 신생아 우대적금 내달 출시…사전 알림 이벤트 - 뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SbDFGZ1Qta2ZhRzl4bFhYNG5qeDRSNkVfLTZwZ2sxcVp6bnEwSGpRUF9sTmZ2RlYtM2t1M3BvVU1vdks4bTdaakIwbWlmdmlDT0ZIakxLME9lc29sUHpYSNIBeEFVX3lxTE5ISGZ3VlBsVFN3RllNNE5UQkdYUEF6MmFZVk5DOU51VE1ZTlh5WDBocEZTeDBFMTFMYS1lTTd3OW4wNGJDeDBWakh6ZEpjT3I5ODdZRS1oWXFhd1ZSOVctZ1R3REpyeFFSRkZPM2hWa1BFc0Q5UHBnRQ?oc=5",
+     "source": "뉴시스",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "하나은행, 신생아 우대적금 내달 출시…사전 알림 이벤트도 - 아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPekZlV3ExWENoVXRFajVIWXFMZ3pOY19MX0gzT21aVjl6Z19VUXZwc0NJWVZIUThucGlCb3VaV0FkS2o2c0NGVHZMeVVIYnMwV2Z2dm9xMENJcnFSNFBqMw?oc=5",
+     "source": "아시아경제",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "하나은행, 신생아 우대적금 내달 출시…사전 알림 이벤트도",
+     "link": "https://view.asiae.co.kr/article/2026120911125576324",
+     "source": "네이버뉴스",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "하나은행, 신생아 우대적금 내달 출시…사전 알림 이벤트",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901460",
+     "source": "네이버뉴스",
+     "date": "2026-12-09"
+    }
+   ],
+   "in_disclosure": true
+  },
   {
    "bank": "IBK기업은행",
    "name": "IBK D-day 적금",
@@ -3939,41 +3974,6 @@
      "title": "Sh수협은행, ‘Sh해양플라스틱Zero!예·적금’ 등 해양특화 상품 2종 리뉴얼 출시 - 어업in수산",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpY0FPdTlGSU5YLWJja2pLUUJHa191c2t6WUpjSXozdlBpN3RxdVFFcEhRTjhWXzR1ZVNPVVIxUDJHNm55bTU1ZEZwR3hNQTZ3eWZBeFZCRWtIUDhTdTRPTGFSd19ESUp4T3FIdW9fMA?oc=5",
      "source": "어업in수산",
-     "date": "2026-10-29"
-    }
-   ],
-   "in_disclosure": false
-  },
-  {
-   "bank": "경남은행",
-   "name": "BNK 포춘 적금",
-   "norm": "BNK포춘적금",
-   "rate": 11.0,
-   "first_news": "2026-10-29",
-   "count": 5,
-   "articles": [
-    {
-     "title": "BNK경남은행, ‘BNK 포춘 적금’ 특판…최고 연 11% 금리 - 글로벌경제신문",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SZVRXVXRRRTVpMzVpRllnX3lWb19rOExqNDZNdTNKMTVKU24waENGOUl6cnlJWEhHQ2NMeG5BQ1IzUlFEendCS0V0eXEyZ0ZBalFJSHV0VE9qU1pYeTY0bTE5bzV0ZGVGOElYWnFaU1fSAXBBVV95cUxPUmVUV1V0UUU1aTM1aUZZZ195Vm9fazhMajQ2TXUzSjE1SlNuMGhDRjlJenJ5SVhIR0NjTHhuQUNSM1JRRHp3QktFdHlxMmdGQWpRSUh1dFRPalNaWHk2NG0xOW81dGRlRjhJWFpxWlNX?oc=5",
-     "source": "글로벌경제신문",
-     "date": "2026-10-29"
-    },
-    {
-     "title": "BNK경남은행, 'BNK 포춘 적금' 특판...최고 연 11% 금리 제공 - 일요경제",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jZlJVMkZINTF0MnZNaENZWVM4RXl2a29BVlloOXFCYm5zUFBLMXpyUFdaM1p1bUFmaFE3d2VXd3YyMEIxcmRkOXlQLVlMWXM5NTZOLWdzRWJDU1ZlRWp1QU9KZkh6c1FyUW5UZUhn?oc=5",
-     "source": "일요경제",
-     "date": "2026-10-29"
-    },
-    {
-     "title": "BNK경남은행, 포춘쿠키 뽑으면 최고 연 11%...BNK 포춘 적금 출시",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=368504",
-     "source": "네이버뉴스",
-     "date": "2026-10-29"
-    },
-    {
-     "title": "BNK경남은행, 'BNK 포춘 적금' 특판…최고 연 11% 금리",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=885297",
-     "source": "네이버뉴스",
      "date": "2026-10-29"
     }
    ],
