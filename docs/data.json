@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11 23:50",
+ "updated_at": "2026-12-12 16:35",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -2541,6 +2541,18 @@
  ],
  "news": [
   {
+   "title": "하나은행, 2027년 신생아·미성년자 위한 맞춤 신상품 적금 출시 사전 알림 이벤트 진행! - 인천타임스",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rZmlXakJkZFF1ZE9vLWNIbi1vTFozSFFNS05PYjJiZGpZMEJENnZPRjZRRWFIYnVWdjc4N3RQRGw0UnUwSnNtQ3B0cjdISjRQRnVUcDNR?oc=5",
+   "source": "인천타임스",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "하나은행, 2027년 양띠 신생아 전용 적금 출시…내년 1월 5일까지 사전 알림 이벤트 - 나눔경제뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWcnFHWWRmUHpCRF9kQ1lCUHB6UDhOMFZqQlJpNEV6SndHTEJjSHp1b3RDa3VlaXlfRjdHOGhjZ09WeXhuNUpSb0lzb3p3U081R19kWlpCQU14Tjd0Vm8yUGZvbl9hOEtJalBhRA?oc=5",
+   "source": "나눔경제뉴스",
+   "date": "2026-12-12"
+  },
+  {
    "title": "BNK경남은행, 창원 청년 자산형성 지원…최고 연 7% 적금 출시 - 쿠키뉴스",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15Qm5lZ0ljcGpyVUtoWUNvZEpudGNlSFE1MnBUeHNMRkRaQXo3SEVXWjhCdnhqejNEMlpWLXM5dXdNZDd2bXlwUVExeHZMMHYwM0NTdThzU2V1Uy1HYzN2WWVOUQ?oc=5",
    "source": "쿠키뉴스",
@@ -2599,23 +2611,9 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45aDNfUmV2andhU0RHcW1NeGFjNlgwZHhFUnN5VGZ1WnNNanI4UEhEWS0takJXa0tUUTEyRWRJeGM0ZVE1ZTN1S0tmTlJ2bEpSa25NU3VZUXlZcmlmNnJZenRpeGlIVmFFMlE?oc=5",
    "source": "월요신문",
    "date": "2026-12-10"
-  },
-  {
-   "title": "하나은행, 미성년자 전용 적금 출시 사전 알림 이벤트 - 한국금융경제신문",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51RDNOTXEzb2NEdDNfalUzLTlfSXd2blBLSVYyMUNfQUZJdk1IYXlWa3BGVkJFNHB2RElianVrY0wtYlF3NkVpQXVVMjllRTduZkVDUWhfaTBXX3c0a1EyRHA2bUsyS0J4d05ZQdIBcEFVX3lxTE1rbDZOSFB1c1pGOV9xbXpkX1NKOFRLMFBLZUxEUklEYnF4NHRiQk9odElhV3g3SjNMYmNmMWtjdzBhRkR5cVZIbVNfcEY1Mm5rWHZiU0xVOHJOSFF3WTc0UWRGdjdxbzZsMUJGb0U0Vkc?oc=5",
-   "source": "한국금융경제신문",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "하나은행, 맞춤 신상품 적금 출시 사전 알림 이벤트 진행 - 우먼컨슈머",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fVzVpTG41dzJkbjVDcXV2OXFScFVKU2NDV1Y5aEwzREtybWp2NUNiVl9ZVmttNUJZOFliWEgwTnR3YkdFd2hDYTRsYWpZMlFaa0ZFZ2p6UmtjOE9XN0huX0xTd19NZXB1aXlj?oc=5",
-   "source": "우먼컨슈머",
-   "date": "2026-12-10"
   }
  ],
  "news_seen": [
-  "294027099dddf454",
-  "795badd0eef491f1",
   "c23cf221fc778f03",
   "29fc8f741a5b9a67",
   "4946d9efea6a4abb",
@@ -3413,7 +3411,9 @@
   "b31a0de2d55e145a",
   "4198a02ebfb3ed81",
   "4763ae7e29a9ed7e",
-  "10a148969be46e08"
+  "10a148969be46e08",
+  "7dfa7a4527f57516",
+  "67c8ad9308c37dc0"
  ],
  "news_seeded": true,
  "news_products": [
