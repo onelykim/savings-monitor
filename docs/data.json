@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 01:38",
+ "updated_at": "2026-12-16 16:57",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -2541,6 +2541,12 @@
  ],
  "news": [
   {
+   "title": "\"여행비 얼마씩 모으면 돼?\"…카뱅, AI 목표적금 출시 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNVGExSUwzVEFaSmdOdUhQLWVScXhoTjRLd0N1NzB5WFVNSm85cFpkT0NlaGVGLVVwM3htYm5Xb2I0dXYyNEJxMFBzZTFJdE1heDBsTVFWcTZneHAtd2xuWElFVU5NckZK?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-16"
+  },
+  {
    "title": "하나은행, ‘2027년 미성년자 전용 적금’ 출시 사전 이벤트 시작 - 사회적경제뉴스",
    "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1GLU5kbzB5ZmdRWXhZWkw2R3h3S2stcXptd2pHUVRsLWFPdWRRcE91UndLOFdkalU5X0V4aVo0cw?oc=5",
    "source": "사회적경제뉴스",
@@ -2605,16 +2611,9 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uaU56WmpMU1VxOXA3RTlaRUg1LXFDVzN0YVFHRTJ0VTIxLU93aGR3ME1WVTEyUXp5Y2RUa080aFZDM2lncUc4eDRFQnZXbEFjVUNxbGFfV1V4ZjlDOUlaNERac0RsblpQaWlOZ2530gFyQVVfeXFMT1B5UGJ5NDlzUDlCMnJlQTBvQ2tZTm1sa2ZBVjRZdWx4bkU5M191UFJEWDM2MVpXMHYyc295VVUtR1R1ZlAwNTJrRHprS3JDUlN2eEpRYndna2hYUkRfdDVsQzkyMTZkbzRKWW9aMkx4d0Zn?oc=5",
    "source": "팝콘뉴스",
    "date": "2026-12-10"
-  },
-  {
-   "title": "하나은행, 2027년 신생아·미성년자 위한 적금 출시 앞두고 사전 알림 이벤트 진행! - Queen 이코노미퀸",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZjJnSG91WFp6dFJvdzlILWlsN0pFRTBERjhaVUtOZW84bEk5WkRoMXpmWGhHdWFEalA1eG10OWMwbUpxeWxsNGVxWkl6ZTh6c2Uzcy1Pd2Q1bG1EVGZYeHpBSjdvTmNrTW53TkhIMTNuOFhXNmFVVkNGTmZuc0ItZ1ZnVnhRaEtKQ0E4clY0NDA?oc=5",
-   "source": "Queen 이코노미퀸",
-   "date": "2026-12-09"
   }
  ],
  "news_seen": [
-  "d75a6cb2671470b8",
   "b5ae60cfe4adb878",
   "4a8ce74af02e5358",
   "51d7c7125ecd7d4d",
@@ -3413,10 +3412,28 @@
   "fbbf7e64dd4addac",
   "fa34ca83412ee578",
   "4b47081a4d686e55",
-  "aa4c325be21f5c7c"
+  "aa4c325be21f5c7c",
+  "500373f9fbf445c3"
  ],
  "news_seeded": true,
  "news_products": [
+  {
+   "bank": "카카오뱅크",
+   "name": "목표적금",
+   "norm": "목표적금",
+   "rate": null,
+   "first_news": "2026-12-16",
+   "count": 1,
+   "articles": [
+    {
+     "title": "\"여행비 얼마씩 모으면 돼?\"…카뱅, AI 목표적금 출시 - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNVGExSUwzVEFaSmdOdUhQLWVScXhoTjRLd0N1NzB5WFVNSm85cFpkT0NlaGVGLVVwM3htYm5Xb2I0dXYyNEJxMFBzZTFJdE1heDBsTVFWcTZneHAtd2xuWElFVU5NckZK?oc=5",
+     "source": "TradingView",
+     "date": "2026-12-16"
+    }
+   ],
+   "in_disclosure": true
+  },
   {
    "bank": "하나은행",
    "name": "2027년 미성년자 전용 적금",
@@ -3928,41 +3945,6 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBveG1MczJUc3hnRTJqVllnb2c3VWlBZjBBV0ZrZnNUM0VGR3ltVEhwLXhBV01aU0RPQ3k5dTJkYk13dk5ndWNTVmpiSTFwREJ6RzZRbHdtMzZ4NC05NkJoQmdkaHpReml3UGtMUg?oc=5",
      "source": "나남뉴스",
      "date": "2026-11-07"
-    }
-   ],
-   "in_disclosure": false
-  },
-  {
-   "bank": "부산은행",
-   "name": "우승기원적금",
-   "norm": "우승기원적금",
-   "rate": 4.9,
-   "first_news": "2026-11-06",
-   "count": 53,
-   "articles": [
-    {
-     "title": "[부산소식]부산은행, BNK썸농구단 우승기원적금 출시 등 - 뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FV3J2aHFEc0FKSFpmNHJYaTZpQVZGX0lQYURRRXlEQzZMd0RJY3RTM2F2UVNSelJibWZ1WXlnVHBzaGJYRVRudnR0UkNxejM2NEFNcl91Y21leVJ6dTdUMjQxWTdiUXZDWkZ0OEctNV9LMnBwSmw2R9IBeEFVX3lxTE9FV3J2aHFEc0FKSFpmNHJYaTZpQVZGX0lQYURRRXlEQzZMd0RJY3RTM2F2UVNSelJibWZ1WXlnVHBzaGJYRVRudnR0UkNxejM2NEFNcl91Y21leVJ6dTdUMjQxWTdiUXZDWkZ0OEctNV9LMnBwSmw2Rw?oc=5",
-     "source": "뉴시스",
-     "date": "2026-11-06"
-    },
-    {
-     "title": "BNK부산은행, ‘BNK썸농구단 우승기원적금’ 출시 - 한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02SmFfMXFDMDg4REpYM3VxMUkyQkRYSVk0TGVtdjVhellDS19obTNOaGFaWEZaWEJBLXlHVFVIUG1lM2htWGV4ejNRbkZzWHBwWGQ3blF3MmExUQ?oc=5",
-     "source": "한국경제",
-     "date": "2026-11-06"
-    },
-    {
-     "title": "부산은행 'BNK썸 농구단 우승기원적금' 출시 - 국제뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wOHFEMVI3QjcxNkcwYW5OcUFTcHhweXJRMjdVbXZyYldwWkhFVEVuMThCczFBX002WDR5ZGRTcjhFbTlwcWp4Z2RyNmoweFlUZXZmUWw2T28xRFR6UmlERTJjU3NZNnp1QlVBMHdR?oc=5",
-     "source": "국제뉴스",
-     "date": "2026-11-06"
-    },
-    {
-     "title": "직관하면 금리 '쑥'…부산은행, BNK썸 우승기원적금 출시 - 노컷뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkVG5ESmljQ1VPR0g2V1dxLXJpaWo3Z1J4YkFUZXhiT0tGQjdhRkw5Z083S3hfeGpDQ2FxV3E2a0JLVTIza05ZdGo3QmJQUVZ3OVE?oc=5",
-     "source": "노컷뉴스",
-     "date": "2026-11-06"
     }
    ],
    "in_disclosure": false
