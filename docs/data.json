@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23 04:07",
+ "updated_at": "2026-12-23 09:19",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -2541,6 +2541,12 @@
  ],
  "news": [
   {
+   "title": "1.1.1. 제주은행, ‘제주 상생포용적금’ 출시 - 일간제주",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBERjJOYmFZb0tKeG43dWNzeTBteXc4dTUtN29zemlCdFBZaS1xUkl1U0NaSXZrOUpTaDROZF9naHpZdnktUmRSOU5kWkNuWWl1VW5EcWo4R1lyWkltMjFYR1A3V2FsWWxxbGNEZg?oc=5",
+   "source": "일간제주",
+   "date": "2026-12-22"
+  },
+  {
    "title": "하나금융, 대전·충청 포용금융 복합거점 구축…100억 대출·연 7.5% 적금 출시 - 뉴시스",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rbG5PeWN2bWJQcWtQbXpoSHBMdktSclcwd3lTOHpqeldoLXp4aHk2RjQzVV9iT0U4VElkYlc4SVQtSlJTcmpLNXJrQ3ZNU2VacjFZZjVwTzdMZmJaNEVBOEJUQXZHUVZjcXAxbU5xcFhWU0tjeTU5btIBeEFVX3lxTE9rbG5PeWN2bWJQcWtQbXpoSHBMdktSclcwd3lTOHpqeldoLXp4aHk2RjQzVV9iT0U4VElkYlc4SVQtSlJTcmpLNXJrQ3ZNU2VacjFZZjVwTzdMZmJaNEVBOEJUQXZHUVZjcXAxbU5xcFhWU0tjeTU5bg?oc=5",
    "source": "뉴시스",
@@ -2605,16 +2611,9 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWcnFHWWRmUHpCRF9kQ1lCUHB6UDhOMFZqQlJpNEV6SndHTEJjSHp1b3RDa3VlaXlfRjdHOGhjZ09WeXhuNUpSb0lzb3p3U081R19kWlpCQU14Tjd0Vm8yUGZvbl9hOEtJalBhRA?oc=5",
    "source": "나눔경제뉴스",
    "date": "2026-12-12"
-  },
-  {
-   "title": "BNK경남은행, 창원 청년 자산형성 지원…최고 연 7% 적금 출시 - 쿠키뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15Qm5lZ0ljcGpyVUtoWUNvZEpudGNlSFE1MnBUeHNMRkRaQXo3SEVXWjhCdnhqejNEMlpWLXM5dXdNZDd2bXlwUVExeHZMMHYwM0NTdThzU2V1Uy1HYzN2WWVOUQ?oc=5",
-   "source": "쿠키뉴스",
-   "date": "2026-12-11"
   }
  ],
  "news_seen": [
-  "7d0743a5794e03e7",
   "517d1d2ffff251f9",
   "7eee2e5e2b6df40a",
   "f5643b3a1c0af8f7",
@@ -3413,10 +3412,28 @@
   "7b412ef3f27d0f42",
   "7a5881dc10ed19bc",
   "10c54ca6c75ef487",
-  "aed3ba78b8696f45"
+  "aed3ba78b8696f45",
+  "973d00a60a982ed0"
  ],
  "news_seeded": true,
  "news_products": [
+  {
+   "bank": "제주은행",
+   "name": "제주 상생포용적금",
+   "norm": "제주상생포용적금",
+   "rate": null,
+   "first_news": "2026-12-22",
+   "count": 1,
+   "articles": [
+    {
+     "title": "1.1.1. 제주은행, ‘제주 상생포용적금’ 출시 - 일간제주",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBERjJOYmFZb0tKeG43dWNzeTBteXc4dTUtN29zemlCdFBZaS1xUkl1U0NaSXZrOUpTaDROZF9naHpZdnktUmRSOU5kWkNuWWl1VW5EcWo4R1lyWkltMjFYR1A3V2FsWWxxbGNEZg?oc=5",
+     "source": "일간제주",
+     "date": "2026-12-22"
+    }
+   ],
+   "in_disclosure": false
+  },
   {
    "bank": "카카오뱅크",
    "name": "목표적금",
@@ -3928,23 +3945,6 @@
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TNk4zU1ZabkNKcmdzSXBmM0sxc1ctT1RrVjV0Y3JaRG9aWndoQi15T1B5REdqMVAxWXpQYXJFRmxwTzJzTmpGdEF4Ymk1eDhqRXFB?oc=5",
      "source": "경제타임스",
      "date": "2026-11-12"
-    }
-   ],
-   "in_disclosure": false
-  },
-  {
-   "bank": "우리은행",
-   "name": "연 13% 적금까지 나왔다",
-   "norm": "연13%적금까지나왔다",
-   "rate": 13.0,
-   "first_news": "2026-11-07",
-   "count": 1,
-   "articles": [
-    {
-     "title": "\"연 13% 적금까지 나왔다\" 우리은행, 월 50만원 저축 가능한 '고금리 특판' 출시 - 나남뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBveG1MczJUc3hnRTJqVllnb2c3VWlBZjBBV0ZrZnNUM0VGR3ltVEhwLXhBV01aU0RPQ3k5dTJkYk13dk5ndWNTVmpiSTFwREJ6RzZRbHdtMzZ4NC05NkJoQmdkaHpReml3UGtMUg?oc=5",
-     "source": "나남뉴스",
-     "date": "2026-11-07"
     }
    ],
    "in_disclosure": false
