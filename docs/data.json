@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28 08:40",
+ "updated_at": "2026-12-29 01:15",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -1176,26 +1176,26 @@
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "정액적립식",
-     "intr_rate": 3.79,
-     "intr_rate2": 3.79
+     "intr_rate": 3.72,
+     "intr_rate2": 3.72
     },
     {
      "save_trm": 24,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "정액적립식",
-     "intr_rate": 3.52,
-     "intr_rate2": 3.52
+     "intr_rate": 3.46,
+     "intr_rate2": 3.46
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "정액적립식",
-     "intr_rate": 3.57,
-     "intr_rate2": 3.57
+     "intr_rate": 3.51,
+     "intr_rate2": 3.51
     }
    ],
-   "best_rate": 3.79,
-   "best_base_rate": 3.79,
+   "best_rate": 3.72,
+   "best_base_rate": 3.72,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EC%9D%80%ED%96%89%20KDB%20%EA%B8%B0%EC%97%85%EC%A0%95%EA%B8%B0%EC%A0%81%EA%B8%88",
    "first_seen": "2026-07-10",
@@ -1239,26 +1239,26 @@
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.99,
-     "intr_rate2": 3.99
+     "intr_rate": 3.92,
+     "intr_rate2": 3.92
     },
     {
      "save_trm": 24,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.62,
-     "intr_rate2": 3.62
+     "intr_rate": 3.56,
+     "intr_rate2": 3.56
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.67,
-     "intr_rate2": 3.67
+     "intr_rate": 3.61,
+     "intr_rate2": 3.61
     }
    ],
-   "best_rate": 3.99,
-   "best_base_rate": 3.99,
+   "best_rate": 3.92,
+   "best_base_rate": 3.92,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EC%9D%80%ED%96%89%20KDB%20%EC%9E%90%EC%9C%A0%EC%A0%81%EA%B8%88",
    "first_seen": "2026-07-10",
@@ -1498,7 +1498,7 @@
      "save_trm": 1,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 2.55,
+     "intr_rate": 2.54,
      "intr_rate2": 4.25
     },
     {
@@ -1666,8 +1666,8 @@
      "save_trm": 12,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.48,
-     "intr_rate2": 4.28
+     "intr_rate": 3.47,
+     "intr_rate2": 4.27
     },
     {
      "save_trm": 24,
@@ -1684,8 +1684,8 @@
      "intr_rate2": 3.5
     }
    ],
-   "best_rate": 4.28,
-   "best_base_rate": 3.48,
+   "best_rate": 4.27,
+   "best_base_rate": 3.47,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EB%86%8D%ED%98%91%EC%9D%80%ED%96%89%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20NH%EC%A7%81%EC%9E%A5%EC%9D%B8%EC%9B%94%EB%B3%B5%EB%A6%AC%EC%A0%81%EA%B8%88",
    "first_seen": "2026-07-10",
@@ -2541,6 +2541,12 @@
  ],
  "news": [
   {
+   "title": "[단신]하나은행, 2027년생 신생아 우대금리 적금 출시 外",
+   "link": "https://www.donga.com/news/Economy/article/all/20261228/135277784/2",
+   "source": "네이버뉴스",
+   "date": "2026-12-29"
+  },
+  {
    "title": "출범 3년 넘은 ‘예·적금 중개 서비스‘, 25개사 중 4곳만 출시",
    "link": "https://biz.chosun.com/stock/finance/2026/12/24/ORP4LLHLYVACFL3UJF6435NGAE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "source": "네이버뉴스",
@@ -2605,16 +2611,9 @@
    "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1GLU5kbzB5ZmdRWXhZWkw2R3h3S2stcXptd2pHUVRsLWFPdWRRcE91UndLOFdkalU5X0V4aVo0cw?oc=5",
    "source": "사회적경제뉴스",
    "date": "2026-12-15"
-  },
-  {
-   "title": "SBI저축은행, 무주택자·취약계층 위한 年 8% 적금 출시 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhVkE1TnFfa2xEUlJQclJjSHE1TXRlalFvdnRLYUdmY2VrcFJtamR1ZHg3SFB2bm5QcXJGTDNpNW1jTGVhdjJLT0MwMXVTOFF2U0tZRDRjM0d0dDhqSWdFOXBxWXMzY2Ji?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-14"
   }
  ],
  "news_seen": [
-  "77c94b36bc147b0d",
   "5b6bd95771118096",
   "e077a7cb12dd0239",
   "f22e73b3e3a4c8e6",
@@ -3413,7 +3412,8 @@
   "c49ad883b2795e4f",
   "35f8c7404525ae2c",
   "4500959d24ac6c48",
-  "803a9794e33e7af6"
+  "803a9794e33e7af6",
+  "c2a70e4bceea963f"
  ],
  "news_seeded": true,
  "news_products": [
