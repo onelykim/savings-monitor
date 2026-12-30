@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30 20:44",
+ "updated_at": "2026-12-31 04:22",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -2541,6 +2541,18 @@
  ],
  "news": [
   {
+   "title": "취약계층 위한 '고금리 적금' 출시 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBc3V0N29jRnBVSVg3N0xhRVo4MlF3VWZwYlJVY2xHbkdJZkFnb09xOGxaSW00QTYzR0tmYlk4QzVhaGEwS3ZtdGp2SzEzSUxkUXFyaUVyS3Y3MkRCdkNwNXZ5YlpJZzdzMW5YUi1B?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "\"여행비 얼마씩 모으면 돼?\"…카뱅, AI 목표적금 출시 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxRkE5UlRVMy1lTHZaVm5JR25UTUx6OUdwS2I0Ymk5SUZpd0o4aGNXN3Mwb215SkZBLXNQWVJHeGZwcVJxUjNYUU9sNk5LUHg2Q2I3c2pMS2c0WDJYMFcxZi1XYldzOW5P?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-30"
+  },
+  {
    "title": "KB·하나 ‘고금리 적금’부터 신한 ‘특판’까지 연말 예·적금 혜택 풍성 - 웰스매니지먼트",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80dG9Ca05QWEdEUGgtbndxUEhFRW9BTWo4NEk4U1o2N0NpVTBkLUVKbG5ybkRHeG43ZFMwdTBfd0NwUmltYkllUENCMHVhYlF6X0NURmpST0RfYndLd0Z0TnB1SzBWNndmTVHSAW5BVV95cUxNSUZHaDZhOHU3Tms3LWdWS2RnOFZQN2FYSGp1R2RnQVlOU0p4Q0phSEdlRUpUaGhRUHlpNDZUNVRiYmRlbWd1cTBBM29uak9zUGwtZXNtd0pPTnM4cmV5YXBOT1JmUkhMSzJ5RjVndw?oc=5",
    "source": "웰스매니지먼트",
@@ -2599,23 +2611,9 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBERjJOYmFZb0tKeG43dWNzeTBteXc4dTUtN29zemlCdFBZaS1xUkl1U0NaSXZrOUpTaDROZF9naHpZdnktUmRSOU5kWkNuWWl1VW5EcWo4R1lyWkltMjFYR1A3V2FsWWxxbGNEZg?oc=5",
    "source": "일간제주",
    "date": "2026-12-22"
-  },
-  {
-   "title": "하나금융, 대전·충청 포용금융 복합거점 구축…100억 대출·연 7.5% 적금 출시 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rbG5PeWN2bWJQcWtQbXpoSHBMdktSclcwd3lTOHpqeldoLXp4aHk2RjQzVV9iT0U4VElkYlc4SVQtSlJTcmpLNXJrQ3ZNU2VacjFZZjVwTzdMZmJaNEVBOEJUQXZHUVZjcXAxbU5xcFhWU0tjeTU5btIBeEFVX3lxTE9rbG5PeWN2bWJQcWtQbXpoSHBMdktSclcwd3lTOHpqeldoLXp4aHk2RjQzVV9iT0U4VElkYlc4SVQtSlJTcmpLNXJrQ3ZNU2VacjFZZjVwTzdMZmJaNEVBOEJUQXZHUVZjcXAxbU5xcFhWU0tjeTU5bg?oc=5",
-   "source": "뉴시스",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "하나금융, 대전·충청 서민금융 복합지원센터 개소…연 100억 대출·최고 연 7.5% 특판 적금 - 서울뉴스통신",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xNGdKNnpnX1RlWGFfcXNYUGRHVGxoeGZZNmp5ME83MjV1UGk3SVhMazZ5YThxZWE4V003dFdEVUhKMXJYU3dPSnp5RVRRVGNuUlFLaEtUeGkxVWdMZ2RoNk9UR0R0MnBrcTdPSw?oc=5",
-   "source": "서울뉴스통신",
-   "date": "2026-12-21"
   }
  ],
  "news_seen": [
-  "7160e145d1c261fb",
-  "fa79258c6069b584",
   "b4bd8a9258bc819c",
   "69f931e88837042a",
   "19fa90af268826fc",
@@ -3413,7 +3411,9 @@
   "a850cfac8288014f",
   "4c7fbf6d278df54c",
   "8a552f5df95937e0",
-  "4351c4772025db10"
+  "4351c4772025db10",
+  "b0ce8317f24d58a4",
+  "4e624602d9d7385a"
  ],
  "news_seeded": true,
  "news_products": [
@@ -3474,13 +3474,19 @@
    "norm": "목표적금",
    "rate": null,
    "first_news": "2026-12-16",
-   "count": 1,
+   "count": 2,
    "articles": [
     {
      "title": "\"여행비 얼마씩 모으면 돼?\"…카뱅, AI 목표적금 출시 - TradingView",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNVGExSUwzVEFaSmdOdUhQLWVScXhoTjRLd0N1NzB5WFVNSm85cFpkT0NlaGVGLVVwM3htYm5Xb2I0dXYyNEJxMFBzZTFJdE1heDBsTVFWcTZneHAtd2xuWElFVU5NckZK?oc=5",
      "source": "TradingView",
      "date": "2026-12-16"
+    },
+    {
+     "title": "\"여행비 얼마씩 모으면 돼?\"…카뱅, AI 목표적금 출시 - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxRkE5UlRVMy1lTHZaVm5JR25UTUx6OUdwS2I0Ymk5SUZpd0o4aGNXN3Mwb215SkZBLXNQWVJHeGZwcVJxUjNYUU9sNk5LUHg2Q2I3c2pMS2c0WDJYMFcxZi1XYldzOW5P?oc=5",
+     "source": "TradingView",
+     "date": "2026-12-30"
     }
    ],
    "in_disclosure": true
