@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31 04:22",
+ "updated_at": "2026-12-31 09:58",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -2541,6 +2541,12 @@
  ],
  "news": [
   {
+   "title": "적금들고 자동차 사고, 기아차 '차량마련' 적금 출시 - 다나와 자동차",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLRmZUU0dwYjB6U1BpaGZLaW9DSmlCaFg2SC1BTk9POWwtSXNBTEtMUGp0YURRODFHOW50REF0QXk0NnRPY2ZaMzROaTFqaG1UcXdvVndYQ2g3MzBmb2c?oc=5",
+   "source": "다나와 자동차",
+   "date": "2026-12-30"
+  },
+  {
    "title": "취약계층 위한 '고금리 적금' 출시 - TradingView",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBc3V0N29jRnBVSVg3N0xhRVo4MlF3VWZwYlJVY2xHbkdJZkFnb09xOGxaSW00QTYzR0tmYlk4QzVhaGEwS3ZtdGp2SzEzSUxkUXFyaUVyS3Y3MkRCdkNwNXZ5YlpJZzdzMW5YUi1B?oc=5",
    "source": "TradingView",
@@ -2605,16 +2611,9 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkTXZIMkREVjlXenNONFR6cnZaS0xZOTlYbVV6MUw4eUQ5RHcwa0M2THdDbmtiZVRKOHE2U2dZRFRuQm8tMmsyRnY0SWV0WXBVb2RUMjBwanVKZU5FWEZzNmI0MC16VGlMZjFDWXJqWEFmNk1ueDJ3RlA3VHoxUQ?oc=5",
    "source": "스카이데일리",
    "date": "2026-12-24"
-  },
-  {
-   "title": "1.1.1. 제주은행, ‘제주 상생포용적금’ 출시 - 일간제주",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBERjJOYmFZb0tKeG43dWNzeTBteXc4dTUtN29zemlCdFBZaS1xUkl1U0NaSXZrOUpTaDROZF9naHpZdnktUmRSOU5kWkNuWWl1VW5EcWo4R1lyWkltMjFYR1A3V2FsWWxxbGNEZg?oc=5",
-   "source": "일간제주",
-   "date": "2026-12-22"
   }
  ],
  "news_seen": [
-  "b4bd8a9258bc819c",
   "69f931e88837042a",
   "19fa90af268826fc",
   "f1ca498b30ae211c",
@@ -3413,7 +3412,8 @@
   "8a552f5df95937e0",
   "4351c4772025db10",
   "b0ce8317f24d58a4",
-  "4e624602d9d7385a"
+  "4e624602d9d7385a",
+  "906bdb7c816475b2"
  ],
  "news_seeded": true,
  "news_products": [
