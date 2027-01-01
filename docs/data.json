@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 07:35",
+ "updated_at": "2027-01-01 12:42",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -2541,6 +2541,18 @@
  ],
  "news": [
   {
+   "title": "예금 금리 하락기 방어 전략…'파킹통장·특판 적금'으로 이자 사수하라 - 매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BOFFhZFgwQUg4eWJiS3hUMFJsUW54aWt2bkNtRGlPRkptUVdpYWdMSE1DTVpwWldqLXRYQnFqWGV3VDhaSXFXMzNLVUQ3SWJlTjRNa0FXTVk1R05laUY3b2dSalU?oc=5",
+   "source": "매일일보",
+   "date": "2027-01-01"
+  },
+  {
+   "title": "예금 금리 하락기 방어 전략…'파킹통장·특판 적금'으로 이자 사수하라",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2035115",
+   "source": "네이버뉴스",
+   "date": "2027-01-01"
+  },
+  {
    "title": "[2027 달라지는 것] 생산적금융 ISA 상반기 출시…이자·배당 전액 '비과세' - 뉴스핌",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hM3JzcFhHWTlPRWVITmk5Z1J4ZTlXZWk2YUN2V0x3UVB0SzdzcFFxRUhIMVVrYlhXd1g0TzEwVlMxUFZ2NUNUemMzSUtYdXZlUkxpTzJNRjNrZkZ6?oc=5",
    "source": "뉴스핌",
@@ -2599,23 +2611,9 @@
    "link": "https://biz.chosun.com/stock/finance/2026/12/24/ORP4LLHLYVACFL3UJF6435NGAE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "source": "네이버뉴스",
    "date": "2026-12-27"
-  },
-  {
-   "title": "출범 3년 넘은 ‘예·적금 중개 서비스‘, 25개사 중 4곳만 출시 - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN21zZ0dJTkxwejZCLTRTTmZtUXdaczN0ellOX1JPd0tZLWtnS21tVXJvdFZTc0t0aFR4TTRnUXBTam5HVTU4blBxM0tMT0w0YmRtRUtzVUpTQzY3WVZDbjFRdFNsSG9XMkhmOGt5eUlhYl9OVnUzc1hGVG5NOF9UUdIBlAFBVV95cUxPRzdrM0p3MldBMEpGaENwOTVqdTZuTDV4MXFWUlJ4Tk8tSzhIVnZSRlpTR2hJaE5LT0Q4bVlLbXhZUGFJNjduWmh6T1NrZ3JscF9zcTNjUVJMQ29YbnFBSEwtSEl1c3VQekpKVVpmNV9oSlhPNVlObnNnNUhjZTZwbjFadExmemczTDU0bU9rNTBON0gt?oc=5",
-   "source": "Chosunbiz",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "\"매일 소액저금으로 다람쥐 키우니 재미 쏠쏠\" 토스뱅크 '키워봐요 31일적금' 출시 한달만 30만 돌파 - https://www.catchnews.kr/",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IWnZJYzV4clJzNFZrWW15RWtUUEIxaHVoMVJTampLT0RhUWJ0ZnlHZHk5UzR5NVRiSjdiOVBPdFhhR2k3M0VQVUVMYlNfYmNOSDBmWGVVSURIS0xKRndXUVhHRTJwcUl2ck53?oc=5",
-   "source": "https://www.catchnews.kr/",
-   "date": "2026-12-24"
   }
  ],
  "news_seen": [
-  "19fa90af268826fc",
-  "f1ca498b30ae211c",
   "3efbcc77b87aa214",
   "3ed842f7f53a798d",
   "1edfc17c38091f63",
@@ -3413,7 +3411,9 @@
   "b0ce8317f24d58a4",
   "4e624602d9d7385a",
   "906bdb7c816475b2",
-  "d140854465e2f675"
+  "d140854465e2f675",
+  "fec4dc900b189507",
+  "061c057cd1e46d5b"
  ],
  "news_seeded": true,
  "news_products": [
