@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02 17:58",
+ "updated_at": "2027-01-03 01:07",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -2541,6 +2541,12 @@
  ],
  "news": [
   {
+   "title": "민생지킴크레딧 연 4.5%·청년미래적금 소득요건 폐지…생산적금융 ISA 상반기 출시 - https://www.diarypoint.com/",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tUG1aNnp6NEFTdjZrb0RKbGtPRmIzVlZCcVNwOVNtbkE5WmdlQ1ljYmsxUkdEby1JeTM3ZnhaRXNUYTYwMEVDcFhUQm1SMUVKa0RHRFFMUDFVeXNlY2lCYkdSZU1uMFJTa2ZB?oc=5",
+   "source": "https://www.diarypoint.com/",
+   "date": "2027-01-02"
+  },
+  {
    "title": "예금 금리 하락기 방어 전략…'파킹통장·특판 적금'으로 이자 사수하라 - 매일일보",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BOFFhZFgwQUg4eWJiS3hUMFJsUW54aWt2bkNtRGlPRkptUVdpYWdMSE1DTVpwWldqLXRYQnFqWGV3VDhaSXFXMzNLVUQ3SWJlTjRNa0FXTVk1R05laUY3b2dSalU?oc=5",
    "source": "매일일보",
@@ -2605,16 +2611,9 @@
    "link": "https://www.donga.com/news/Economy/article/all/20261228/135277784/2",
    "source": "네이버뉴스",
    "date": "2026-12-29"
-  },
-  {
-   "title": "출범 3년 넘은 ‘예·적금 중개 서비스‘, 25개사 중 4곳만 출시",
-   "link": "https://biz.chosun.com/stock/finance/2026/12/24/ORP4LLHLYVACFL3UJF6435NGAE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-   "source": "네이버뉴스",
-   "date": "2026-12-27"
   }
  ],
  "news_seen": [
-  "3efbcc77b87aa214",
   "3ed842f7f53a798d",
   "1edfc17c38091f63",
   "4e2d5dd11200c91b",
@@ -3413,7 +3412,8 @@
   "906bdb7c816475b2",
   "d140854465e2f675",
   "fec4dc900b189507",
-  "061c057cd1e46d5b"
+  "061c057cd1e46d5b",
+  "4719d90850f7da6d"
  ],
  "news_seeded": true,
  "news_products": [
